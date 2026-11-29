@@ -23,4 +23,12 @@
 
 [Архив](archive.md)
 
-Связаться со мной можно через SimpleX: [ссылка на контакт SimpleX](https://smp18.simplex.im/a#7VdnQWiFgN_xi4BoW1QFBVJLWPeN5uEtJRZqyUy8ydY)
+## Контакты
+
+- Gmail: [yurii.buresuto@gmail.com](mailto:yurii.buresuto@gmail.com)
+- [SimpleX](https://smp17.simplex.im/a#C30c20jrDmDbd7Zts0H-_sir3R-6RC1aLk9TjqAw2GU)
+
+## Внешние ссылки
+
+- [X](https://x.com/yurii_buresuto)
+- [note](https://note.com/yurii_buresuto)
