@@ -27,8 +27,8 @@ Use the language first, even if you make mistakes. An illustrated introduction t
 
 - Gmail: [yurii.buresuto@gmail.com](mailto:yurii.buresuto@gmail.com)
 - [SimpleX](https://smp17.simplex.im/a#C30c20jrDmDbd7Zts0H-_sir3R-6RC1aLk9TjqAw2GU)
+- [X](https://x.com/yurii_buresuto)
 
 ## External links
 
-- [X](https://x.com/yurii_buresuto)
 - [note](https://note.com/yurii_buresuto)
