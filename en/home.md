@@ -23,4 +23,12 @@ Use the language first, even if you make mistakes. An illustrated introduction t
 
 [Archive](archive.md)
 
-Contact me on SimpleX: [SimpleX contact link](https://smp18.simplex.im/a#7VdnQWiFgN_xi4BoW1QFBVJLWPeN5uEtJRZqyUy8ydY)
+## Contact
+
+- Gmail: [yurii.buresuto@gmail.com](mailto:yurii.buresuto@gmail.com)
+- [SimpleX](https://smp17.simplex.im/a#C30c20jrDmDbd7Zts0H-_sir3R-6RC1aLk9TjqAw2GU)
+
+## External links
+
+- [X](https://x.com/yurii_buresuto)
+- [note](https://note.com/yurii_buresuto)
