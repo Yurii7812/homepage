@@ -11,10 +11,10 @@
 [ブレスト的な言語学習](brainstorm-language-learning/guide.md)  
 間違ってもいいから、まず使う。自己生成と修正フィードバックによる言語学習を図解で紹介。
 
-[図でわかるウェビングの実践](webbing-practice/guide.md)  
-日記・紙のツェッテルカステン・ランダムインプットを、6点の図解と具体例で紹介。
+[図でわかるウェビングの実践](webbing-practice/guide.md) · [バージョン履歴](webbing-practice/history.md)  
+日記・紙のツェッテルカステン・ランダムインプットを、段階ごとの図解と具体例で紹介。
 
-[図でわかる 紙の知識管理術（最新版）](paper-pkm/guide.md) · [バージョン履歴](paper-pkm/history.md)  
+[図でわかる 紙の知識管理術（最新版）](paper-pkm/guide.md) · [詳細参照](paper-pkm/details.md) · [バージョン履歴](paper-pkm/history.md)  
 紙のウェビング、フォルゲゼッテル、索引、日記の実践ガイド。
 
 ## 作品
