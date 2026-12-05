@@ -11,6 +11,9 @@
 [ブレスト的な言語学習](brainstorm-language-learning/guide.md)  
 間違ってもいいから、まず使う。自己生成と修正フィードバックによる言語学習を図解で紹介。
 
+[図でわかるウェビングの実践](webbing-practice/guide.md)  
+日記・紙のツェッテルカステン・ランダムインプットを、6点の図解と具体例で紹介。
+
 ## 作品
 
 [I love U Rubik's Cube](../cube/?lang=ja)（3D モデル）
