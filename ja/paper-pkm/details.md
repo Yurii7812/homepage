@@ -124,7 +124,7 @@ A4の紙に自由に書く。本文・紙自身のIDは青、IDは左上。日�
 
 <figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">グローバルインデックス</span></div>仏教 <span class="ref">1a-1</span><br>無我 <span class="ref">1a1</span></div><div class="sheet"><div class="sheet-title"><span class="own">1a-1 仏教</span></div>無我 <span class="ref">1a1(1)</span><br>毒矢 <span class="ref">1a1(2)</span></div></div><figcaption>一般的なキーワードから、個々のノートや話題の索引へ進む例。</figcaption></figure>
 
-旧公開記事には五十音順・満杯時の4分割という詳しい案がある。現在も必須の運用かは本人の最近の記録で確認できなかったので、現行ルールとして断定しない。[旧版の詳しい分割図](guide-2026-12-05-v2.md)は履歴から参照できる（詳細は[第2改訂版の詳細ページ](details-2026-12-05-v2.md#step-8)）。
+旧公開記事には五十音順・満杯時の4分割という詳しい案がある。現在も必須の運用かは本人の最近の記録で確認できなかったので、現行ルールとして断定しない。[旧版の詳しい分割図](details-2026-12-05-v2.md#step-8)を参照できる。ただし旧版の通常ノートIDには誤りがある。
 
 <div id="step-9"></div>
 
