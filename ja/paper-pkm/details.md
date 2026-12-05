@@ -2,7 +2,7 @@
 
 [基本編](guide.md) · [バージョン履歴](history.md)
 
-必要な問いを選んで、その箇所だけ読んでください。
+**2026年12月5日 第3改訂版（原記録照合）。** 必要な問いを選んで、その箇所だけ読んでください。本人の記録にない規則を補わず、検討案・旧案・説明用の例は区別します。
 
 <div id="questions"></div>
 
@@ -10,251 +10,199 @@
 
 関連する詳細：[携帯メモ](#step-3) · [上位トピック](#step-5) · [本ごとの系列](#step-6) · [全体索引の分割](#step-8) · [早見表](#step-10)
 
-<div id="step-1"></div><div id="branch-layout"></div><div id="folgezettel-tree"></div><div id="infinite-id-tree"></div>
+<div id="step-1"></div>
 
-
-## 1. まず書き、IDを付ける
-
-[問いの地図に戻る](#questions)
-
-A4を縦に置き、左上を空けて青で自由に書きます。日付を右上に書いても便利です。内容を書いてから既存のノートとの関係を考え、左上にその紙自身のIDを青で書きます。長い文章、図、箇条書き、途中の考えをそのまま残して構いません。
-
-
-<figure><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">1</span></div>算数について考える<br>分数 …<br>掛け算 …</div><div class="sheet small"><div class="sheet-title"><span class="own">1a</span></div>分数を理解する …</div></div><figcaption>左上にその紙自身のIDを青で書きます。</figcaption></figure>
-
-
-IDは書いた順番ではなく、関連する、広げる、深めるという内容上の関係で決めます。例えば次のように分岐します。関連があるからといってすべてを一つの枝に押し込む必要はありません。
-
-
-<figure><ul class="tree"><li><span>1</span> 算数について考える<ul><li><span>1a</span> 分数を理解する</li><li><span>1b</span> 分数から割合へ広げる</li><li><span>1c</span> 掛け算を考える<ul><li><span>1c1</span> 掛け算の意味を深める</li><li><span>1c2</span> 掛け算の図を考える</li><li><span>1c3</span> 掛け算を応用する</li></ul></li></ul></li></ul><figcaption>1c1〜1c3は1cに関係する別の発展。単に書いた順番だけで枝を深くしません。</figcaption></figure>
-
-
-
-<div id="step-2"></div><div id="reference-ink"></div>
-
-
-## 2. ノート同士を矢印で結ぶ
+## 1. 何から書く？ — 通常ノートのID
 
 [問いの地図に戻る](#questions)
 
-本文中の参照先IDと矢印は赤で書きます。`->1a` は現在の文章の続きが1aにあること、`1a->` は1aの続きが現在の文章にあることを示します。複数の続きは `->1a, 2, 3` と書けます。
+<div id="branch-layout"></div><div id="folgezettel-tree"></div><div id="infinite-id-tree"></div>
 
+**最初の通常ノートは1aです。1という通常ノートは存在しません。** これはBURESUTO「紙のPKMの方法」の本人の記述に基づきます。
 
-<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1</span></div>分数の考え方。 <span class="ref">-&gt;1a</span></div><div class="sheet"><div class="sheet-title"><span class="own">1a</span></div><span class="ref">1-&gt;</span> 分数の考え方の続き。</div></div><figcaption>左の1から右の1aへ続きます。両方に記せば、どちらから読んでもつながりが分かります。</figcaption></figure>
+A4の紙に自由に書く。本文・紙自身のIDは青、IDは左上。日付・時刻は右上。日付スタンプ等は黒でもよいとした記録があります。
 
+- 1aから始め、続きは1a1、1a2…とする。
+- 同じ大きな話題の別の話題なら1bから始め、その続きは1b1、1b2…。
+- 本人の例では、仏教と全く関係のない話なら2aから始める。さらに別の仏教に関係する話題を2cなどから始めてもよい。
 
-`(1)`、`(2)` は文章中の特定箇所を示す位置番号で、ノートIDとは別です。元の箇所の番号には赤い下線を引きます。特定箇所を指す必要があれば `->2(3)` のように書けますが、普段は矢印とIDだけで十分です。
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title">系列1（紙そのものではない）</div><ul class="tree"><li><span>1a</span> 仏教のある話題<ul><li><span>1a1</span> 続き</li><li><span>1a2</span> 続き</li></ul></li><li><span>1b</span> 仏教の別の話題<ul><li><span>1b1</span> 続き</li><li><span>1b2</span> 続き</li></ul></li></ul></div><div class="sheet"><div class="sheet-title">系列2（紙そのものではない）</div><ul class="tree"><li><span>2a</span> 無関係な新しい話題</li><li><span>2c</span> 仏教に関係する別の話題（本人の例）</li></ul></div></div><figcaption>1、2だけの通常ノートはない。意味の関係は番号だけで決めず、索引と参照で結び直せる。</figcaption></figure>
 
+別の話題が出たときに番号をどうするかは、話の連続性を考えて決める。すべてを一つの枝に押し込む必要はない。
 
-<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1</span></div>続きの位置 <span class="ref">-&gt;2(3)</span></div><div class="sheet"><div class="sheet-title"><span class="own">2</span></div><span class="ref">1-&gt;</span> 続きの文章 <span class="underline">(3)</span></div></div><figcaption>赤い下線の(3)は位置番号。必要なときだけIDと組み合わせます。</figcaption></figure>
+<div id="step-2"></div>
 
+## 2. 紙同士を結ぶには？ — 参照・位置番号
 
+[問いの地図に戻る](#questions)
+
+<div id="reference-ink"></div>
+
+本人の記録では、`文->ID` は「続きはこれを見て」、`ID->文` は「このIDの文脈でこの話をしている」を意味する。参照先ID・矢印は赤で書く。
+
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1a</span></div>ある考察 <span class="ref">-&gt;1a1</span></div><div class="sheet"><div class="sheet-title"><span class="own">1a1</span></div><span class="ref">1a-&gt;</span> 続きの考察</div></div><figcaption>1aと1a1を相互に参照する例。</figcaption></figure>
+
+紙の特定の箇所を指すには(1)、(2)…の位置番号を使う。本人の記録には「基本的に毎回書くのでいいと思う。メモ帳でも」とあり、特定箇所と引用側を区別するため、元の箇所の(n)に下線を引く。
+
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1a1</span></div>本文 <span class="underline">(1)</span> <span class="ref">-&gt;1a3</span></div><div class="sheet"><div class="sheet-title"><span class="own">1a3</span></div><span class="ref">1a1(1)-&gt;</span> その箇所の文脈で考える</div></div><figcaption>本人のノート間リンク例に沿った表記。位置番号は通常ノートのIDではない。</figcaption></figure>
+
+同じ紙の中でも、(1)で示した箇所から離れた場所に`(1)->`と書き、続きを書ける。
 
 <div id="step-3"></div>
 
-
-## 3. 小型メモ帳を持ち歩く
-
-[問いの地図に戻る](#questions)
-
-小さな紙のメモ帳を持ち歩き、思いつきを順番に書きます。新しいページに書き始めるたび、自分でページ番号を記入します。このメモ帳ではページ番号がリンク用のIDです。必要なら位置番号も使えます。内容は後で正式なA4ノートへ移せます。メモ帳は捨てることがあるので、正式なノートからメモ帳への戻り参照は原則作りません。
-
-
-<figure><div class="notebook"><div class="sheet"><div class="sheet-title"><span class="own">ページ 1</span></div>思いつきの続きは <span class="ref">-&gt;2</span></div><div class="sheet"><div class="sheet-title"><span class="own">ページ 2</span></div>別の考えを書き留める。 <span class="ref">-&gt;3</span></div></div><div class="notebook"><div class="sheet"><div class="sheet-title"><span class="own">ページ 3</span></div><span class="ref">2-&gt;</span> 2ページからの続き。</div><div class="sheet"><div class="sheet-title"><span class="own">ページ 4</span></div>さらに考えたこと。</div></div><figcaption>1ページの ->2 は続きの行き先。3ページの 2-> は、その文章が2ページからの続きである印です。ページ番号とFolgezettel IDは別です。</figcaption></figure>
-
-
-
-<div id="step-4"></div><div id="evolving-topic-index"></div>
-
-
-## 4. トピックインデックスを作る
+## 3. 外出先で書くには？ — 小型メモ帳
 
 [問いの地図に戻る](#questions)
 
-ノートがたまって探しにくくなったら、A4にトピックインデックスを作ります。左上に基点となる通常ノートIDとハイフン付き番号を書き、本文にキーワードと参照先IDを記入します。キーワードは青、参照先IDは赤です。粒度は実際のノートを見て決め、必要のない索引は作りません。
+小さなメモ帳（A6など）を持ち歩き、ページに連番を付ける。メモ帳内ではページ番号を参照先として使える。例えば`1(1)->`、同じページ内なら`(1)->`。
 
-`1-1` は通常ノート1を基点とする最初のインデックス、`1-2` は同じ基点の別のインデックスです。`1c-1` は通常ノート1cを基点とします。基点ひとつにつき複数作れます。索引が複数ページになる場合はコロン（:）で続きのページを区別します。例：1-1、1-1:2、1-1:3。索引の上部にはタイトルも記入します。
+正式な紙のノートのIDがその場で分からない場合、学校・図書館へ行く前に使う番号を決める案も本人の記録にある。メモ帳のページ番号は通常ノートのIDとは別の仕組みである。
 
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">メモ帳・ページ1</span></div>思いつき <span class="underline">(1)</span> <span class="ref">-&gt;2</span></div><div class="sheet"><div class="sheet-title"><span class="own">メモ帳・ページ2</span></div><span class="ref">1(1)-&gt;</span> 続き</div></div><figcaption>ページ1は携帯メモ帳のページ番号であり、通常ノート1ではない。</figcaption></figure>
 
-<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1-1 算数</span></div>分数 <span class="ref">1a</span><br>掛け算 <span class="ref">1c</span></div><div class="sheet"><div class="sheet-title"><span class="own">1-2 算数の応用</span></div>応用 <span class="ref">1c3</span></div><div class="sheet"><div class="sheet-title"><span class="own">1c-1 掛け算</span></div>意味 <span class="ref">1c1</span><br>図 <span class="ref">1c2</span></div></div><figcaption>左上のインデックス自身のIDは青。索引内の参照先IDは赤。</figcaption></figure>
+<div id="step-4"></div>
 
+## 4. 索引を作るには？ — トピックインデックス
 
+[問いの地図に戻る](#questions)
+
+<div id="evolving-topic-index"></div>
+
+ダブルインデックス方式は、一般的なキーワードから探すグローバルインデックスと、特定のテーマの細かなキーワード・まとめを載せるトピックインデックスを併用する。
+
+本人の「紙のPKMの方法」にある具体例：1aの続きの内容をまとめ、1a-1という索引を作り、1aの手前に置く。必要ならさらに複雑になった枝にも索引を作る。
+
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1a-1 仏教のまとめ</span></div>説一切有部 <span class="ref">1a(1)</span><br>無我 <span class="ref">1a1(1)</span><br>毒矢 <span class="ref">1a1(2)</span></div><div class="sheet"><div class="sheet-title"><span class="own">1a</span></div>説一切有部</div><div class="sheet"><div class="sheet-title"><span class="own">1a1</span></div>無我・毒矢</div></div><figcaption>本人が記録した索引例。保管順は1a-1、1a、1a1、1a2…で、索引を本体の手前に置く。</figcaption></figure>
+
+キーワードだけでなく文脈に依存したまとめも書いてよい。索引の上部にはタイトルを書く。1a3が複雑になれば1a3-1のような索引も作れる。別の系列を参照してもよい。
+
+11月13日の記録には1-1、1-2、1-3などの番号付き索引もある。これらは索引IDであり、通常ノート「1」があるという意味ではない。最新の細部が確定していないため、基本例には本人が明示した1a-1を使用する。
 
 <div id="step-5"></div>
 
-
-## 5. 上位トピックを後から追加する
+## 5. 上位のトピックを作りたい場合
 
 [問いの地図に戻る](#questions)
 
-最初から「宗教」のような広い分類を作る必要はありません。仏教の本を読み、ノートが増えたら仏教の索引を作り、さらに必要になれば宗教の索引を後から追加できます。上位を参照するときは赤い `↑` を使い、直接の上位インデックスを記します。下位の項目には原則として特別な記号は不要です。関連するインデックスを近くに保管できます。
+最初から全体を分類しなくてもよい。トピックが増えて必要になったら上位の索引を作り、下位の索引から参照できる。
 
+11月13日の記録では、上位索引を作り、下位の索引で `^数学 1-3` のように指す方式が述べられている。下位を示す記号についても検討がある。これは当時の記法であり、現在も必ず同じ記号を使うとは断定しない。
 
-<figure><div class="diagram-stage">① まず書く</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">1</span></div>仏教の本A</div></div><div class="diagram-stage">② 必要になって索引を作る</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">1-1 仏教の本A</span></div>無我：本A <span class="ref">1a</span></div><div class="sheet small"><div class="sheet-title"><span class="own">1-2 仏教</span></div>仏教の本A <span class="ref">1-1</span></div></div><div class="diagram-stage">③ 上位が必要になったら追加</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">1-2 仏教</span></div><span class="ref">↑</span> 宗教 <span class="ref">1-3</span><br>仏教の本A <span class="ref">1-1</span></div><div class="sheet small"><div class="sheet-title"><span class="own">1-3 宗教</span></div>仏教 <span class="ref">1-2</span></div></div><figcaption>本Aから始め、仏教、宗教の順に必要に応じて追加した例。索引名は出発点であり、内容を縛る分類ではありません。</figcaption></figure>
-
-
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1a-1 仏教</span></div>無我 <span class="ref">1a1</span><br>関連する宗教の索引へ</div><div class="sheet"><div class="sheet-title"><span class="own">上位の索引（例）</span></div>仏教 <span class="ref">1a-1</span><br>他の宗教の索引</div></div><figcaption>上位の索引は後から作れる。図では上位索引のIDを仮定していない。</figcaption></figure>
 
 <div id="step-6"></div>
 
-
-## 6. 本ごとに書き、共通の索引で結ぶ
+## 6. 別の本・別の系列を同時に探すには？
 
 [問いの地図に戻る](#questions)
 
-異なる本は原則として別のFolgezettel系列から始めます。本Aを1、本Bを2から始めれば、内容が関連していても両者を同じ枝に押し込む必要はありません。仏教全般のインデックスには両方の系列のノートを登録できます。
+トピックインデックスには他の系列のノートも登録できる。異なる本を必ず別系列にしなければならないという規則は、今回照合した本人の記録からは確認できない。内容・思考の連続性に応じて決める。
 
-
-<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1 仏教の本A</span></div><span class="ref">1a</span> 無我：本A<br><span class="ref">1b</span> 比較</div><div class="sheet"><div class="sheet-title"><span class="own">1-1 仏教の本A</span></div>無我：本A <span class="ref">1a</span></div><div class="sheet"><div class="sheet-title"><span class="own">1-2 共通の仏教索引</span></div>無我：本A <span class="ref">1a</span><br>無我：本B <span class="ref">2a</span></div><div class="sheet"><div class="sheet-title"><span class="own">2-1 仏教の本B</span></div>無我：本B <span class="ref">2a</span></div><div class="sheet"><div class="sheet-title"><span class="own">2 仏教の本B</span></div><span class="ref">2a</span> 無我：本B<br><span class="ref">2b</span> 比較</div></div><figcaption>本ごとの系列は別々のまま、共通のトピックインデックスから両方を探せます。</figcaption></figure>
-
-
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1a-1 共通の話題</span></div>本Aの無我 <span class="ref">1a1</span><br>本Bの説明 <span class="ref">2c</span></div><div class="sheet"><div class="sheet-title"><span class="own">1a1</span></div>本Aについて</div><div class="sheet"><div class="sheet-title"><span class="own">2c</span></div>本Bについて</div></div><figcaption>別の系列の内容を一つの索引から探す例。ノートの置き場所を変更しない。</figcaption></figure>
 
 <div id="step-7"></div>
 
-
-## 7. 大きく発展した枝を独立させる
+## 7. 大きな話題が独立したら？
 
 [問いの地図に戻る](#questions)
 
-枝が大きく発展し、専門化・高度化したら、新しい独立したIDを作れます。例えば掛け算の1cから2を新設し、その後は主に2、2a、2bへ書きます。1cとその既存ノートは削除も移動もしません。
+ある話題が発展して別の系列として扱いたくなったら、元のノートはそのまま残して独立先を作る。
 
+11月13日の本人の記録では、元の索引に↳、独立した側に↰を書いて往復できるようにした。11月28日の検討でも、別の話題を無理に元の枝の子にしない方針がある。
 
-<figure><div class="diagram-stage">① 独立前：元の系列</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">1c 掛け算</span></div><span class="ref">1c1</span> 意味<br><span class="ref">1c2</span> 図</div></div><div class="diagram-stage">② 独立後：新しい系列を追加</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">1c 掛け算</span></div>元のノートは残る<br><span class="ref">1c1</span>, <span class="ref">1c2</span></div><div class="sheet small"><div class="sheet-title"><span class="own">2 掛け算</span></div>以後の記録 <span class="ref">2a</span>, <span class="ref">2b</span></div></div><div class="diagram-stage">③ 3枚のトピックインデックス</div><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1-1 算数</span></div>掛け算 <span class="ref">1c</span>, <span class="ref">2</span></div><div class="sheet"><div class="sheet-title"><span class="own">1c-1 掛け算</span></div><span class="ref">↳</span> 掛け算 <span class="ref">2</span></div><div class="sheet"><div class="sheet-title"><span class="own">2-1 掛け算</span></div><span class="ref">↰</span> 掛け算 <span class="ref">1c</span></div></div><figcaption>1c系列は元の位置に残ります。親の1-1には両方のIDを、1c-1には独立先を、2-1には独立元を記します。矢印は赤です。</figcaption></figure>
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1a-1 元の索引</span></div><span class="ref">↳</span> 新しい話題 <span class="ref">2a</span></div><div class="sheet"><div class="sheet-title"><span class="own">2a-1 独立先の索引</span></div><span class="ref">↰</span> 元の話題 <span class="ref">1a1</span></div><div class="sheet"><div class="sheet-title"><span class="own">2a</span></div>新しい話題のノート</div></div><figcaption>説明用のID例。数字だけの通常ノートは作らない。元の索引と独立先を往復できる。</figcaption></figure>
 
-
+一般的な関連は、11月3日の本人の案では星印を先頭につけて記す。赤点による旧0Indexの印は11月13日に不要とされた記録がある。
 
 <div id="step-8"></div>
 
-
-## 8. グローバルインデックスを作り、分割する
-
-[問いの地図に戻る](#questions)
-
-グローバルインデックスは、A4用紙にキーワードと対応するIDを書いた全体の入口です。左上に担当する文字範囲を青で書き、キーワードを五十音順に並べ、参照先IDを赤で記します。英語のキーワードはアルファベット順に管理します。独立先と独立元は ↳ / ↰ で示します。旧0Indexと赤点を不要とした11月13日の記録があります。後に検討された0-0については[新しい索引の規則](#step-11)を参照してください。
-
-1枚がいっぱいになったら、まず登録済みの言葉をすべて読みの五十音順に並べます。その実際の並びを、件数がおおむね均等になるよう4組に分け、それぞれを新しいA4索引に写します。境界は各組の先頭の言葉から決め、左上に担当範囲を書きます。言葉を機械的に文字種で等分する必要はありません。たとえば「掛け算・記録｜工夫・計算｜言葉・宗教｜仏教・分数」と分けたら、2枚目は「工夫から言葉の前まで」です。
-
-境界に書いた言葉そのものは、その言葉から始まる索引に入れます。その直前の言葉までは前の索引です。最初の索引は先頭の言葉より前、最後の索引は末尾より後に新しい言葉が来ても担当します。範囲の境界は重複も空白も生じません。各紙に書き足す余白を残し、途中に入る言葉は空欄に書くか、順番が崩れるときはその範囲を書き直します。別の範囲は書き直しません。
-
-いずれかの範囲がいっぱいになったら、その範囲の言葉を再び順に並べて4組にし、その範囲だけを4枚に分けます。再分割した4枚は元の範囲の上限・下限を引き継ぎます。写し終えたら件数・順序・IDを確認します。これは索引の範囲の分割で、A4用紙を裁断するのではありません。
-
-
-<figure><div class="diagram-stage">① いっぱいになった1枚</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">あ〜ん</span></div>掛け算 <span class="ref">1c</span>, <span class="ref">2</span><br>記録 <span class="ref">1</span><br>工夫 <span class="ref">1a</span><br>計算 <span class="ref">1c1</span><br>言葉 <span class="ref">2a</span><br>宗教 <span class="ref">1-3</span><br>仏教 <span class="ref">1-2</span><br>分数 <span class="ref">1a</span></div></div><div class="diagram-stage">② 分布に合わせて4範囲へ</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">最初〜工夫の前</span></div>掛け算 <span class="ref">1c</span>, <span class="ref">2</span><br>記録 <span class="ref">1</span></div><div class="sheet small"><div class="sheet-title"><span class="own">工夫〜言葉の前</span></div>工夫 <span class="ref">1a</span><br>計算 <span class="ref">1c1</span></div><div class="sheet small"><div class="sheet-title"><span class="own">言葉〜仏教の前</span></div>言葉 <span class="ref">2a</span><br>宗教 <span class="ref">1-3</span></div><div class="sheet small"><div class="sheet-title"><span class="own">仏教〜最後</span></div>仏教 <span class="ref">1-2</span><br>分数 <span class="ref">1a</span></div></div><div class="diagram-stage">③ 満杯の範囲だけ再び4分割</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">工夫〜計画の前</span></div>工夫 <span class="ref">1a</span></div><div class="sheet small"><div class="sheet-title"><span class="own">計画〜経験の前</span></div>計画 <span class="ref">1b</span></div><div class="sheet small"><div class="sheet-title"><span class="own">経験〜計算の前</span></div>経験 <span class="ref">2a</span></div><div class="sheet small"><div class="sheet-title"><span class="own">計算〜言葉の前</span></div>計算 <span class="ref">1c1</span></div></div><div class="diagram-stage">ほかの3枚はそのまま</div><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">最初〜工夫の前</span></div>…</div><div class="sheet small"><div class="sheet-title"><span class="own">言葉〜仏教の前</span></div>…</div><div class="sheet small"><div class="sheet-title"><span class="own">仏教〜最後</span></div>…</div></div><figcaption>実際の言葉を順に並べて4組にし、各組の先頭の言葉を境界にします。③では2枚目だけを4枚に再編し、ほかの3枚はそのままです。図では再分割までに計画・経験が追加されています。</figcaption></figure>
-
-
-
-<div id="step-9"></div><div id="filing-stack"></div>
-
-
-## 9. 保管して探す
+## 8. 全体の索引を作るには？
 
 [問いの地図に戻る](#questions)
 
-通常ノートはFolgezettel順にA4クリアファイルへ保管します。例えば 1、1a、1b、1c、1c1、2、2a の順です。量が増えたらファイルを分け、必要に応じてID付きの付箋を目印にします。トピックインデックスは関連するものを近くにまとめ、見つけやすくします。日記は左上にA、B、C…を基点とするID、右上に実際の日付を書き、別のクリアファイルに保管します（[日記の記法](#step-13)）。
+グローバルインデックスは「ハーブ」「運動」のような一般的なキーワードから全体のノートを探すための入口。トピックインデックスはテーマの中の細かな語や文脈依存のまとめを含む。
 
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">グローバルインデックス</span></div>仏教 <span class="ref">1a-1</span><br>無我 <span class="ref">1a1</span></div><div class="sheet"><div class="sheet-title"><span class="own">1a-1 仏教</span></div>無我 <span class="ref">1a1(1)</span><br>毒矢 <span class="ref">1a1(2)</span></div></div><figcaption>一般的なキーワードから、個々のノートや話題の索引へ進む例。</figcaption></figure>
 
-<figure><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">通常ノート</span></div><span class="ref">1</span> <span class="ref">→</span> <span class="ref">1a</span> <span class="ref">→</span> <span class="ref">1b</span><br><span class="ref">1c</span> <span class="ref">→</span> <span class="ref">1c1</span> <span class="ref">→</span> <span class="ref">2</span></div><div class="sheet small"><div class="sheet-title"><span class="own">トピックインデックス</span></div><span class="ref">1-1</span><br><span class="ref">1-2</span><br><span class="ref">1c-1</span><br><span class="ref">2-1</span></div><div class="sheet small"><div class="sheet-title"><span class="own">日記・別ファイル</span></div>A / A:1 / A-1</div></div><figcaption>通常ノートはID順に、日記は別のクリアファイルへ。</figcaption></figure>
+旧公開記事には五十音順・満杯時の4分割という詳しい案がある。現在も必須の運用かは本人の最近の記録で確認できなかったので、現行ルールとして断定しない。[旧版の詳しい分割図](guide-2026-12-05-v2.md)は履歴から参照できる（詳細は[第2改訂版の詳細ページ](details-2026-12-05-v2.md#step-8)）。
 
+<div id="step-9"></div>
 
-探すときは、グローバルインデックスでキーワードを探し、記されたIDからノートまたはトピックインデックスへ進みます。トピックインデックスから個別のノートを探し、必要に応じて矢印で続きへ進みます。
+## 9. どう保管して、どう探す？
 
+[問いの地図に戻る](#questions)
+
+<div id="filing-stack"></div>
+
+本人の記録にある保管例は、索引を通常ノートの手前に置く方式。
+
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title">手前から順に</div>1a-1（まとめ・索引）<br>1a<br>1a1<br>1a2<br>1b<br>1b1<br>2a</div><div class="sheet"><div class="sheet-title">日記</div>A<br>A:1<br>A-1<br>A-2<br>B…</div></div><figcaption>通常ノートは1aから始まる。日記は別のID体系を使う。</figcaption></figure>
+
+過去のノートは消さず、必要なものを索引から探す。索引は単なる分類のためではなく、再読や新しい考察への入口になる。
 
 <div id="step-10"></div>
 
-
-## 10. 早見表
+## 10. 現行ルールの早見表
 
 [問いの地図に戻る](#questions)
 
-| | |
-|---|---|
+| 記法 | 意味 |
+| --- | --- |
+| 1a | 最初の通常ノート（1は存在しない） |
+| 1a1、1a2 | 1aの続き |
+| 1b、1b1… | 別の話題・その続き |
+| 2a | 関係のない新しい話題の例 |
+| 1a-1 | 1aに関するまとめ兼索引 |
+| 1a-1:2 | 同じ索引の続き |
+| 文→ID | 続きは指定IDにある |
+| ID→文 | 指定IDの文脈で考える |
+| (n) | 紙の中の位置番号。元の箇所は下線で区別 |
+| 青・赤 | 本文と自身のIDは青。参照先IDと強調は赤 |
+| A・B・C… | 日記の日付ごとの基点。右上に実際の日付 |
+| A:1、A:2 | キーワード・まとめなど |
+| A-1、A-2、A-1a | ジャーナリングと分岐 |
 
-| 通常ノート | A4に自由に書き、内容の関係でIDを決める。 |
-
-| 索引のID | 基点ID-番号。1-1、1-2、1c-1、2-1。基点ごとに複数可。 |
-
-| 索引を作る時 | 書き進めて必要になった時。 |
-
-| グローバル索引 | A4に五十音順。満杯の範囲を分布に応じて4分割。 |
-
-| : | 同じ索引や日付まとめの続きのページ。例：1a-1:2。日記のキーワード・まとめはA:1、A:2…。 |
-
-| ↑ | 直接の上位トピックインデックス。 |
-
-| ↳ / ↰ | 独立先 / 独立元。一般的な関連とは区別する。 |
-
-| ☆ | 一般的な関連。一筆書きの星。 |
-
-| ○ | まとめ・進捗など。例：○ まとめ 1a、○ 進捗 1b。 |
-
-| ->ID / ID-> | 現在の文章から続きへ / 指定IDから現在の文章へ。 |
-
-| (n) | 位置番号。元の番号に赤い下線。必要なときだけ位置指定。 |
-
-| 青 / 赤 | 本文・キーワード・左上のその紙自身のIDは青。参照先IDと索引用記号は赤。 |
-
-| 携帯メモ | ページ番号をリンクIDにする。一時的で、正式ノートから原則参照しない。 |
-
-| 保管 | A4クリアファイル。日記は別ファイル。 |
-
-紙とペンだけで始められます。まず1枚書き、必要になった索引から育ててください。
-
-
+過去の記号や索引分類の細部は次の節に分けて記載する。
 
 <div id="step-11"></div>
 
-## 11. 新しい索引の規則
+## 11. 索引が増えたら？ — コロンと分類
 
 [問いの地図に戻る](#questions)
 
-2026年11月27日・29日の検討では、紙の上で思考が生まれた場所と、内容の分類が一致しない問題を扱いました。例えば読書の話から習慣の考察が生まれ、1a4に書いたとしても、習慣が読書の下位概念とは限りません。元のノートを移動せず、別の索引から参照できるようにします。11月28日の記録では、独立した話題をさらに掘り下げるときは、無理に元の枝の子にせず、新しい番号から始める方針も示されています。
+### 11.1 同じ索引の続き（確定）
 
-### 11.1 0-0と分類の発展
+12月5日の本人の訂正によって、続きはカンマでなくコロンを使う。日記のA:1、A:2とは別に、トピックインデックスの例では1a-1、1a-1:2、1a-1:3と進む。
 
-[問いの地図に戻る](#questions)
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1a-1</span></div>最初の索引</div><div class="sheet"><div class="sheet-title"><span class="own">1a-1:2</span></div>続き</div><div class="sheet"><div class="sheet-title"><span class="own">1a-1:3</span></div>さらに続き</div></div><figcaption>同じ索引の続きにはコロン。</figcaption></figure>
 
-0-0には個別のキーワードではなく、大きなグループやカテゴリー、既存の包含関係に収まらない話題を記入します。分類が増えたら0-1、0-2、0-3などに展開する方法を検討しています。
+### 11.2 0-0と分類（11月27日・29日の本人の検討）
 
-<figure><div class="diagram-stage">分類の入口から必要に応じて展開する</div><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">0-0</span></div>宗教に関する話題<br>社会に関する話題<br>まだ分類できない話題</div><div class="sheet"><div class="sheet-title"><span class="own">0-1</span> 宗教</div>仏教 <span class="ref">1-1</span><br>宗教の比較 <span class="ref">3a</span></div><div class="sheet"><div class="sheet-title"><span class="own">0-2</span> 社会</div>習慣 <span class="ref">1a4</span></div></div><figcaption>説明用の分類例。思考の経緯は元のノートに残し、索引から異なる視点で参照する。</figcaption></figure>
+0-0には大きなグループ、カテゴリー、既存の包含関係に入らない話題を記す。分類を必要に応じ0-1、0-2などへ展開する案が記録されている。
 
-これは11月13日に廃止するとした旧0Index（キーワード一覧）とは役割が異なります。11月27日の記録ではAll、ゼロ番台、その他のトピックインデックスの三種類を区別する必要性も示されています。正式名称や詳細な運用は未確定です。
+<figure><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">0-0</span></div>大きな分類<br>未分類の話題</div><div class="sheet"><div class="sheet-title"><span class="own">0-1</span></div>宗教系（例）</div><div class="sheet"><div class="sheet-title"><span class="own">0-2</span></div>社会系（例）</div></div><figcaption>検討中の分類構造の説明例。0-0は通常ノートではない。</figcaption></figure>
 
-### 11.2 コロンによるページの続き
+11月27日にはAll、ゼロ番台、その他のトピックインデックスを区別する必要があるとも述べられた。名称や正確な使い分けは未確認。11月29日には索引を細分化するときのみ1a-1aなどを使う案もある。これらはコロンによるページの続きと区別する。
 
-[問いの地図に戻る](#questions)
-
-**2026年12月5日の確定ルール：続きのページにはカンマではなくコロン（:）を使います。**
-
-<figure><div class="sheets"><div class="sheet small"><div class="sheet-title"><span class="own">1a-1</span></div>記憶<br>最初のページ</div><div class="sheet small"><div class="sheet-title"><span class="own">1a-1:2</span></div>記憶<br>2ページ目</div><div class="sheet small"><div class="sheet-title"><span class="own">1a-1:3</span></div>記憶<br>3ページ目</div></div><figcaption>同じ索引が続くときはコロン。索引そのものの細分化と区別する。</figcaption></figure>
-
-12月1日の自己メモでは、ハイフンが別の区切りと混同されるためコロンを検討していました。0-0:2、1a-0:2、All:2も同じ規則です。索引を細分化する場合に1a-1aのような枝番号を使う案もありましたが、単なるページの続きとは異なります。
+11月13日に廃止を検討した旧0Index（キーワード一覧）と、後の0-0を同一のものとして説明しない。
 
 <div id="step-12"></div>
 
-## 12. ウェビングと知識の再構築
+## 12. 学習に使うには？ — 知識の再構築
 
 [問いの地図に戻る](#questions)
 
-ウェビングは紙に文章や単語を自由に配置し、線でつなぐ記法です。分類を先に決めず、思いついたことから書き、書いたもの同士を結びつけて考えを発展させます。絵や説明図も自由に加えます。詳しい実践は[図でわかるウェビングの実践](../webbing-practice/guide.md)を参照してください。
+本人の12月3日の記録では、紙に自分で書くこと、トピックインデックスで抽象化すること、ウェビング、同じ情報を何度も書き直して保存することの重要性を検討している。
 
-### 12.1 読書と想起（試行案）
+12月4日の想起型ウェビングは試行案である。内容を理解して読む → 区切りで本を閉じ、覚えているものを紙に書く → 固有名詞・専門用語・年代を原文で補う → 関係付け・補足・抽象化を行う。キーワードの形にこだわらず説明でもよい。読書効率・定着への効果は本人の運用でまだ検証中。
 
-[問いの地図に戻る](#questions)
+AIに知識を丸ごと預けるのではなく、自分で想起し言語化し、紙で考える。転記・検索用の整理や反論・検証の補助にAIを使う。紙を必ずスキャンする必要はなく、読み上げてAIに伝える方法もある。
 
-当初は読書中にキーワードを書き、後からウェビングする方法を検討しました。しかしそれでも読む速度が落ちたため、12月4日には本を読んでから覚えているものを書く方法へと発展しました。単語の形にこだわらず、思い出した説明や断片を書いてよいと考えています。
-
-<figure><div class="sheets"><div class="sheet small"><div class="sheet-title">① 読む</div>現象・意味を理解する</div><div class="sheet small"><div class="sheet-title">② 本を閉じる</div>思い出した説明を書く</div><div class="sheet small"><div class="sheet-title">③ ウェビング</div>つなぎ、原文と照合する</div></div><figcaption>想起型ウェビング。読書効率や記憶への効果は試行中であり、最適な方法と確定したものではない。</figcaption></figure>
-
-### 12.2 知識を再構築する
-
-[問いの地図に戻る](#questions)
-
-過去のノートを読み返し、思い出し、別のノートと結び、文章や図としてまとめ直す。トピックインデックスにはキーワードだけでなく、文脈に依存したまとめを書いてよい。新しい理解を得たら元のノートを消さず、新しいノートとして残すこともできる。
-
-AIにすべての思考を委ねず、まず紙で自分の手と頭を使って考えます。必要に応じてAIに説明し、反論や検証を求め、その内容を吟味します。転記や検索のための整理はAIに任せてもよいですが、理解のための言語化や関連付けとは区別します。紙を必ずスキャンする必要はなく、読み上げて伝える方法もあります。
+[ウェビングの実践：読書と想起](../webbing-practice/guide.md#recall-practice)
 
 <div id="step-13"></div>
 
-## 日記の記法 — A・B・C方式（2026年12月5日確定）
+## 13. 日記の記法 — A・B・C方式（2026年12月5日確定）
 
 [問いの地図に戻る](#questions)
 
@@ -276,3 +224,7 @@ AIにすべての思考を委ねず、まず紙で自分の手と頭を使って
 
 
 [問いの地図に戻る](#questions) · [基本編](guide.md)
+
+## 参照した記録と記述の区別
+
+BURESUTO「紙のPKMの方法」の本人のノード、ダブルインデックス方式（10月12日・11月3日・13日）、11月27日・29日の雑記、12月3〜4日の知識再構築・想起型ウェビング、12月5日の本人の訂正を照合した。旧記事にしか見当たらない詳細を現行の必須ルールとはしない。図の話題は説明用の例。私的な雑記の原文は公開しない。
