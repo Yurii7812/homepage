@@ -14,6 +14,9 @@
 [図でわかるウェビングの実践](webbing-practice/guide.md)  
 日記・紙のツェッテルカステン・ランダムインプットを、6点の図解と具体例で紹介。
 
+[図でわかる 紙の知識管理術（最新版）](paper-pkm/guide.md) · [バージョン履歴](paper-pkm/history.md)  
+紙のウェビング、フォルゲゼッテル、索引、日記の実践ガイド。
+
 ## 作品
 
 [I love U Rubik's Cube](../cube/?lang=ja)（3D モデル）
