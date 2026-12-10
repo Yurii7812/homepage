@@ -20,11 +20,7 @@ the-note
 
 最初に開くのは index（索引の入口）である。
 
-```text
-# index
-
-日記
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>Linux terminal</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line">$ the-note</div></div></div><div class="cui-arrow"><kbd>起動</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>index.md</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># index</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-link">日記</span></div></div></div></div><figcaption>起動すると最初に索引の入口が開く。</figcaption></figure>
 
 以下の画面図は操作を説明するために簡略化したもの。実際の端末の配色や幅、リンクの表示名は異なる。
 
@@ -32,32 +28,10 @@ the-note
 
 Vim のノーマルモードで `gj`（g、j の順）を押す。今日の日付ノートが開き、本文末尾の空行で入力モードになる。なければ新規作成される。
 
-```text
-index
-  │ gj
-  ▼
-# 2026-12-10
-group:
-日記
-
-│ ← ここから書く
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>index.md</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># index</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-link">日記</span></div></div></div><div class="cui-arrow"><kbd>gj</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>2026-12-10</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 2026-12-10</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">日記</span></div><div class="cui-line">&nbsp;</div><div class="cui-line">中国史の本を読んだ。</div><div class="cui-line">秦は各地を統一した。</div><div class="cui-line">文字や度量衡も統一した。</div><div class="cui-line">&nbsp;</div><div class="cui-line">昼食を食べて散歩した。</div><div class="cui-line">&nbsp;</div><div class="cui-line">自由とは選べることなのか？</div></div><div class="cui-foot">-- INSERT --</div></div></div><figcaption>gj を押すと今日のノートが開き、末尾から書き始められる。</figcaption></figure>
 
 日記も読書の記録も思索も、すべて同じ日付ノートに書く。
 
-```text
-# 2026-12-10
-group:
-日記
-
-中国史の本を読んだ。
-秦は各地を統一した。
-文字や度量衡も統一した。
-
-昼食を食べて散歩した。
-
-自由とは選べることなのか？
-```
 
 話題ごとに新しいノートを作る必要はない。次の日に gj を押せばその日の日付ノートが開く。
 
@@ -67,39 +41,17 @@ Vim に不慣れなら、まず Esc で入力モードから抜けること、i 
 
 例えば秦の統一について、後で見つけられるようにしたいとする。その話の最初の行の上に、短いキーワードを置く。
 
-```text
-秦の統一*
-秦は各地を統一した。
-文字や度量衡も統一した。
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>保存前</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-mark">秦の統一*</span></div><div class="cui-line">秦は各地を統一した。</div><div class="cui-line">文字や度量衡も統一した。</div></div></div><div class="cui-arrow"><kbd>:w</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>保存後</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-mark">### 秦の統一</span></div><div class="cui-line">&nbsp;</div><div class="cui-line">秦は各地を統一した。</div><div class="cui-line">文字や度量衡も統一した。</div><div class="cui-line">&nbsp;</div><div class="cui-line">昼食を食べて散歩した。</div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-mark">### 自由と選択</span></div><div class="cui-line">自由とは選べることなのか？</div></div></div></div><figcaption>印は話の最初に置く。後から別の印を付けてもよい。</figcaption></figure>
 
-保存すると、行末の * が印に変わる。
+図のように保存すると、行末の * が印に変わる。
 
-```text
-### 秦の統一
-
-秦は各地を統一した。
-文字や度量衡も統一した。
-```
 
 最初から `### 秦の統一` と入力してもよい。印は下の文章を指す。## や #### は印にならない。
 
 すでに書いた文章にも印を付けられる。ノーマルモードで話の最初の行にカーソルを置き、O（大文字）で上に行を作って入力し、Esc で戻る。
 
-もう一つ印を付けると、次のようになる。
+図のように、別の話にも印を付けられる。
 
-```text
-### 秦の統一
-
-秦は各地を統一した。
-文字や度量衡も統一した。
-
-昼食を食べて散歩した。
-
-### 自由と選択
-
-自由とは選べることなのか？
-```
 
 `go` を押すと現在のノートの印の一覧が開き、選んだ印へ移動できる。印は話題の目印であり、厳密な章立てを作る必要はない。
 
@@ -107,35 +59,16 @@ Vim に不慣れなら、まず Esc で入力モードから抜けること、i 
 
 秦の統一を歴史という分類に載せる。ノーマルモードで `gc` を押す。
 
-```text
-gc
- ↓
-印を選ぶ
-  秦の統一        ← 選ぶ
-  自由と選択
- ↓ Enter
-分類先を選ぶ
-  ＋ 新しいグループ
-  歴史            ← 選ぶ
-  哲学
- ↓ Enter
-分類完了
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>印を選ぶ（gc）</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-selected">&gt; 秦の統一</span></div><div class="cui-line">  自由と選択</div></div><div class="cui-foot">印&gt; </div></div><div class="cui-arrow"><kbd>Enter</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>分類先を選ぶ</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line">＋ 新しいグループ</div><div class="cui-line"><span class="cui-selected">&gt; 歴史</span></div><div class="cui-line">  哲学</div></div><div class="cui-foot">分類先&gt; </div></div></div><figcaption>印を選んでから、所属先を選ぶ。</figcaption></figure>
+
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>2026-12-10</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 2026-12-10</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">日記</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-mark">### 秦の統一</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">歴史</span></div><div class="cui-line">&nbsp;</div><div class="cui-line">秦は各地を統一した。</div><div class="cui-line">文字や度量衡も統一した。</div></div></div><div class="cui-arrow"><kbd>参照</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>歴史</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 歴史</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">index</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-meta">down:</span></div><div class="cui-line"><span class="cui-link">秦の統一</span></div></div></div></div><figcaption>日付ノートに所属先が表示され、歴史から印へ移動できる。</figcaption></figure>
 
 印と分類先の画面では文字を入力して検索できる。Ctrl+J / Ctrl+K で選択し、Enter で決定する。Esc で中止する。
 
 歴史がまだ存在しない場合は分類先画面の「＋ 新しいグループ」を選ぶ。名前を入力して作成する。分類先の画面で検索欄が空なら index 直下からたどり、右矢印で中へ、左矢印で上へ移動する。名前を打てば階層をまたいで検索できる。
 
-分類後、日付ノートには印の所属先が表示される。
+分類後は、図のように日付ノートの印の下に所属先が表示される。
 
-```text
-### 秦の統一
-group:
-歴史
-
-秦は各地を統一した。
-文字や度量衡も統一した。
-```
 
 同じ印を別のグループにも載せられる。元の文章を切り取ったり移動したりすることはない。分類するのは印であり、日付ノート全体ではない。
 
@@ -145,25 +78,7 @@ group:
 
 `gi` を押すと index が開く。Tab で次のリンク、Shift+Tab で前のリンクへ移動し、Enter でリンク先を開く。端まで移動すると止まる。
 
-```text
-# index
-日記
-
-歴史
-哲学
-  │
-  └─ 歴史を選んで Enter
-          ↓
-     # 歴史
-
-     秦の統一
-          │ Enter
-          ▼
-     # 2026-12-10
-     ...
-     ### 秦の統一
-     秦は各地を統一した。
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>index.md</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># index</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-link">日記</span></div><div class="cui-line"><span class="cui-link">歴史</span></div><div class="cui-line"><span class="cui-link">哲学</span></div></div></div><div class="cui-arrow"><kbd>Enter</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>歴史</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 歴史</span></div><div class="cui-line"><span class="cui-meta">down:</span></div><div class="cui-line"><span class="cui-link">秦の統一</span></div></div></div><div class="cui-arrow"><kbd>Enter</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>2026-12-10</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 2026-12-10</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">日記</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-mark">### 秦の統一</span></div><div class="cui-line">秦は各地を統一した。</div></div></div></div><figcaption>gi で index を開き、歴史から日付ノートの印に直接進む。</figcaption></figure>
 
 歴史のノートは本文を書く場所ではなく、索引として働く。新しい参照は上に並ぶ。Backspace で戻る、g. で進む、_ で直前のノートと往復する。
 
@@ -175,12 +90,9 @@ group:
 
 分類全体を編集する場合は `gz` を押す。グループの木がテキストで表示される。
 
-```text
-歴史
-  中国史
-  西洋史
-哲学
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>gz：編集前</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line">歴史  〔20261210080001〕</div><div class="cui-line">  中国史  〔20261210080003〕</div><div class="cui-line">哲学  〔20261210080002〕</div></div></div><div class="cui-arrow"><kbd>:w</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>編集後</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line">歴史  〔20261210080001〕</div><div class="cui-line">  中国史  〔20261210080003〕</div><div class="cui-line"><span class="cui-mark">  西洋史</span></div><div class="cui-line">哲学  〔20261210080002〕</div><div class="cui-line"><span class="cui-mark">  中国史  〔20261210080003〕</span></div></div></div></div><figcaption>緑の行は追加したもの。西洋史は新規、中国史は同じ識別子をコピーして複数所属にする。</figcaption></figure>
+
+<figure class="cui-figure"><div class="cui-tree"><div>index</div><ul><li>日記 → 日付ノート</li><li>歴史<ul><li>中国史</li><li>西洋史</li></ul></li><li>哲学<ul><li>中国史（同一グループ）</li></ul></li></ul></div><figcaption>論理的な階層。グループ名は重複させず、同じグループが複数の親を持てる。</figcaption></figure>
 
 これは字下げの仕組みを説明する模式図。実際の既存グループ行には識別子が付いている。その識別子を消さずに行を移す。
 
@@ -192,28 +104,12 @@ group:
 
 :w で反映する。変更前のバックアップが作られる。分類の変更は本文を書いた位置とは独立している。
 
-```text
-index
- ├─ 日記 → 日付ノート
- ├─ 歴史
- │   ├─ 中国史 → 秦の統一（印）
- │   └─ 西洋史
- └─ 哲学 → 自由と選択（印）
-```
 
 ## 7. 検索で見つける
 
 `gs` を押すと検索画面が開く。ノートの題、印、本文から探せる。本文が一致した場合はその行へ移動できる。
 
-```text
-┌────────────────┬────────────────┐
-│ 候補           │ プレビュー   │
-│ 2026-12-10     │ ### 秦の統一  │
-│   秦の統一     │ 秦は各地を... │
-├────────────────┴────────────────┤
-│ 開く> 秦                        │
-└─────────────────────────────────┘
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>gs：検索結果</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-selected">&gt; 秦の統一</span></div><div class="cui-line">  2026-12-10</div><div class="cui-line">  秦は各地を統一した。</div></div><div class="cui-foot">開く&gt; 秦</div></div><div class="cui-window"><div class="cui-title"><span>プレビュー</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-mark">### 秦の統一</span></div><div class="cui-line">秦は各地を統一した。</div><div class="cui-line">文字や度量衡も統一した。</div></div></div></div><figcaption>左から候補を選び、右のプレビューを見て Enter で開く。</figcaption></figure>
 
 文字を入力して絞り込み、Enter で開く。検索の開始範囲は現在の所属グループなどによる。Ctrl+A で全体、Ctrl+D で下位グループを含めるか切り替え、左右矢印で階層移動。Tab でノートのみ／印を含む表示を切り替え、Shift+Tab で関係も表示する。-語 で除外検索できる。
 
@@ -221,26 +117,12 @@ index
 
 後日、文字の統一について書き、以前の「秦の統一」を参照したいとする。カーソルを置いて `gl` を押し、検索で印を選ぶ。
 
-```text
-gl → 検索 → 秦の統一 → Enter
-
-文字の統一について考えた。
-秦の統一             ← リンク
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>gl：リンク先を選ぶ</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-selected">&gt; 秦の統一</span></div><div class="cui-line">  自由と選択</div></div><div class="cui-foot">リンク&gt; 秦</div></div><div class="cui-arrow"><kbd>Enter</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>編集中のノート</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line">文字の統一について考えた。</div><div class="cui-line"><span class="cui-link">秦の統一</span></div></div></div></div><figcaption>リンクは元の印のある行を指す。gk はこのノートの印を検索する。</figcaption></figure>
 
 通常の gl はカーソル行の直下にリンクを入れる。文章の途中の言葉そのものをリンクにしたいなら、Vim のビジュアルモードで文字を選択して gl を押す。
 
 同じ日付ノートの印を参照したい場合にも gl が使える。自分のノートの印だけを探すなら `gk` が使える。
 
-```text
-### 秦の統一
-（以前の文章）
-       ▲
-       │ リンク
-（別の話）
-       │
-文字の統一についての続き
-```
 
 リンクの実体は Markdown。例えば次の形で保存される（IDは例）。
 
@@ -254,14 +136,7 @@ gl → 検索 → 秦の統一 → Enter
 
 長い補足やまとめを本文に混ぜたくない場合は、子ノートを作ってリンクできる。カーソルを置いて `gn` を押す。選択した文字を題にするなら、範囲選択から gn を押す。印の行にカーソルがある場合はその印の子になる。
 
-```text
-日付ノート
-  ### 秦の統一
-      │ gn
-      ▼
-  秦の統一についての補足
-      context: 秦の統一
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>2026-12-10</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 2026-12-10</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">日記</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-mark">### 秦の統一</span></div><div class="cui-line"><span class="cui-meta">down:</span></div><div class="cui-line"><span class="cui-link">秦の統一についての補足</span></div><div class="cui-line">&nbsp;</div><div class="cui-line">秦は各地を統一した。</div></div></div><div class="cui-arrow"><kbd>gn</kbd><b>→</b></div><div class="cui-window"><div class="cui-title"><span>子ノート</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 秦の統一についての補足</span></div><div class="cui-line"><span class="cui-meta">context:</span></div><div class="cui-line"><span class="cui-link">秦の統一</span></div><div class="cui-line">&nbsp;</div><div class="cui-line">補足を書く。</div></div></div></div><figcaption>印の行で gn を押すと、その印の子ノートを作れる。</figcaption></figure>
 
 AIがまとめや回答を作る場合には、リンク付きの印として本文の流れに結ぶことができる。
 
@@ -284,17 +159,7 @@ AIがまとめや回答を作る場合には、リンク付きの印として本
 | down: | 子ノート・グループや分類された印 |
 | backlinks: | そのノートや印を参照している箇所 |
 
-```text
-### 秦の統一
-group:
-歴史
-down:
-秦の統一についての補足
-backlinks:
-文字の統一について
-
-秦は各地を統一した。
-```
+<figure class="cui-figure"><div class="cui-flow"><div class="cui-window"><div class="cui-title"><span>2026-12-10</span><span class="cui-dots">● ● ●</span></div><div class="cui-body"><div class="cui-line"><span class="cui-link"># 2026-12-10</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">日記</span></div><div class="cui-line">&nbsp;</div><div class="cui-line"><span class="cui-mark">### 秦の統一</span></div><div class="cui-line"><span class="cui-meta">group:</span></div><div class="cui-line"><span class="cui-link">歴史</span></div><div class="cui-line"><span class="cui-meta">down:</span></div><div class="cui-line"><span class="cui-link">秦の統一についての補足</span></div><div class="cui-line"><span class="cui-meta">backlinks:</span></div><div class="cui-line"><span class="cui-link">文字の統一について</span></div><div class="cui-line">&nbsp;</div><div class="cui-line">秦は各地を統一した。</div></div></div><div class="cui-explain"><p><b>group:</b> 所属する分類</p><p><b>down:</b> この印の子ノート</p><p><b>backlinks:</b> この印を参照した箇所</p></div></div><figcaption>関係は印の直下に表示される。元の本文はそのまま残る。</figcaption></figure>
 
 down: と backlinks: はアプリが管理する。リンクを重複して書き足す必要はない。日付ノートには日記への所属があり、各印はそれぞれ別の分類に載せられる。
 
