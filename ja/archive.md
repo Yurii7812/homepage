@@ -1,6 +1,24 @@
 # アーカイブ
 
-過去の作品・資料
+2026年12月10日以前の思想、方法、アプリ、作品の記録。現在のジャーナリング方式とは区別し、過去の資料として保存している。信仰の信仰、全肯定、ブレストトランスを含む旧思想もここに収録する。
+
+[以前のホームページ（2026-12-10保存）](home-2026-12-10.md)
+
+## 旧思想・方法・アプリ
+
+- [ブレストという思想（信仰の信仰・全肯定・ブレストトランス）](brainstorm-philosophy/guide.md)
+- [ブレスト的な言語学習](brainstorm-language-learning/guide.md)
+- [図でわかるウェビングの実践](webbing-practice/guide.md) · [履歴](webbing-practice/history.md)
+- [紙の知識管理術](paper-pkm/guide.md) · [詳細](paper-pkm/details.md) · [履歴](paper-pkm/history.md)
+- [BURESUTO](https://github.com/Yurii7812/buresuto)
+
+## 作品
+
+- [I love U Rubik's Cube](../cube/?lang=ja)
+- [無限階段](../infinite-staircase/?lang=ja)
+- [蟹のカノン](../crab-canon/?lang=ja)
+
+## 以前からのアーカイブ
 
 [Gnosis](https://github.com/Yurii7812/gnosis)  
 Markdown のノートを本物の Vim で書き、リンクでつないで育てる PKM（個人の知識管理）です。日本語と英語に対応し、Linux・macOS・Windows 用のインストーラーがあります。
