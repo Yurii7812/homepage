@@ -10,7 +10,7 @@
 
 まず紙を一枚用意する。右上に日付、左上にページIDを書く。最初の日付を A とし、その日の一枚目を A1、二枚目を A2 とする。次の日付は B1、B2……とする。
 
-![日付とページIDの書き方](figures/page-id.svg)
+<figure class="journal-figure "><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><div class="blank-paper"></div></div><div class="sheet "><div class="sheet-title"><span class="own">A2</span><span class="sheet-date">2026-12-10</span></div><div class="blank-paper"></div></div><div class="sheet "><div class="sheet-title"><span class="own">B1</span><span class="sheet-date">2026-12-11</span></div><div class="blank-paper"></div></div></div><figcaption>A1、A2 は同じ日。日付が変わったら B1。紙はこの順に保管する。</figcaption></figure>
 
 IDはページを見つけるためのもの。話題や分類を表す番号ではない。
 
@@ -18,7 +18,7 @@ IDはページを見つけるためのもの。話題や分類を表す番号で
 
 日付とIDを書いたら、題や分類を考える必要はない。話題が変わっても、同じ紙の余白に続ける。
 
-![一枚の紙に文章・日記・ウェビングを書く例](figures/free-writing.svg)
+<figure class="journal-figure paired"><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div>中国史の本を読んだ。<br>秦は各地を統一した。<br>文字や度量衡の統一も重要。<br><br>昼食を食べて散歩した。<br><br>自由とは選べることなのか？<br><div class="mini-web"><span>選択</span><b>―</b><span>自由</span></div></div><div class="guide-explain"><p>読書・学習</p><p>日常の記録</p><p>思索・ウェビング</p></div></div><figcaption>文章や図を、話題別に分けずに同じ紙に書く。</figcaption></figure>
 
 文章、箇条書き、図、ウェビングを混ぜて構わない。余白がなくなったら A2 に続ける。
 
@@ -28,7 +28,7 @@ IDはページを見つけるためのもの。話題や分類を表す番号で
 
 上の紙には複数の話題がある。後から参照したい箇所に、(1)、(2) のような番号を付ける。番号はページ内の位置を特定するための印であり、すべての文章に付ける必要はない。
 
-![ページ内の番号付きの印](figures/marks.svg)
+<figure class="journal-figure paired"><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><span class="ref">(1)</span> 秦は各地を統一した。<br>文字や度量衡の統一も重要。<br><br>昼食を食べて散歩した。<br><br><span class="ref">(2)</span> 自由とは選べることなのか？</div><div class="guide-explain"><p><span class="ref">A1(1)</span> は A1 の最初の印。</p><p><span class="ref">A1(2)</span> は A1 の二番目の印。</p><p>昼食の記録には印を付けていない。</p></div></div><figcaption>紙自身のIDと、紙の中の位置番号を組み合わせる。</figcaption></figure>
 
 A1(1) と書けば A1 の一つ目の印、A1(2) なら二つ目の印を指す。ページが同じなら (1) だけでもよい。
 
@@ -36,7 +36,7 @@ A1(1) と書けば A1 の一つ目の印、A1(2) なら二つ目の印を指す�
 
 同じページで、別の話を挟んだ後に (1) の続きを書きたくなったとする。
 
-![続きと参照の矢印の違い](figures/reference.svg)
+<figure class="journal-figure "><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><span class="ref">(1)</span> 秦は各地を統一した。<br><br>昼食を食べた。<br><br><span class="ref">(1) →</span> 統一は行政にも影響した。</div><div class="sheet "><div class="sheet-title"><span class="own">B1</span><span class="sheet-date">2026-12-11</span></div><span class="ref">A1(1) →</span> 秦の統一についての続き。<br><br>文字の統一について <span class="ref">→ A1(1)</span></div></div><figcaption>左は同じ紙の中の参照。右は別の紙の中の参照。番号から文へは文脈の続き、文から番号へは参照先。</figcaption></figure>
 
 番号から文章へ矢印を引けば、その文章が (1) の続きであることを表す。
 
@@ -54,7 +54,7 @@ A1(1) と書けば A1 の一つ目の印、A1(2) なら二つ目の印を指す�
 
 例えば歴史の分類に T1 というIDを割り当てる。T1-1 はその分類の最初の索引ページである。そこへキーワードと参照先を書く。
 
-![索引の参照から元の紙を開く](figures/index-entry.svg)
+<figure class="journal-figure flow"><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">A1(1)</span></div><div class="guide-arrow"><span>参照</span><b>→</b></div><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><span class="ref">(1)</span> 秦は各地を統一した。<br>文字や度量衡の統一も重要。<br><br>昼食を食べて散歩した。<br><br><span class="ref">(2)</span> 自由とは選べることなのか？</div></div><figcaption>索引にはキーワードと参照先を書く。元の紙を移さない。</figcaption></figure>
 
 自由については別の分類（例えば T2 哲学）に載せられる。T2-1 に「自由と選択　A1(2)」と書けばよい。
 
@@ -73,15 +73,17 @@ T1、T2、T3……は分類ごとの固定IDであり、末尾の番号はその
 
 T0 には最上位の分類だけを書く。歴史 T1 の下に中国史 T3 を置きたいなら、T1-0 に「中国史 T3」と書く。中国史の紙を歴史の紙の隣へ移動する必要はない。T3 は常に T2 の後、T4 の前に置く。
 
-![分類の参照関係と紙の物理的な番号順を区別した図](figures/index-order.svg)
+<figure class="journal-figure"><div class="diagram-stage">① 分類の関係 — 索引に分類IDを書く</div><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">最上位</span></div>歴史　<span class="ref">T1</span><br>哲学　<span class="ref">T2</span></div><div class="sheet "><div class="sheet-title"><span class="own">T1-0</span><span class="sheet-date">歴史</span></div>中国史　<span class="ref">T3</span><br>スピリチュアル史　<span class="ref">T12</span><br>歴史哲学　<span class="ref">T11</span></div><div class="sheet "><div class="sheet-title"><span class="own">T3-0</span><span class="sheet-date">中国史</span></div>下位分類を必要に応じて書く。</div></div><figcaption>T1-0 から T3 を参照する。T3 の紙自体が T1 の中に入るわけではない。</figcaption></figure>
 
-この図の上段は**索引に書かれた分類の関係**、下段は**実際の収納順**である。歴史 T1 に T3、T12、T11 が関連していても、紙は T3、T11、T12 のそれぞれの番号の位置に置く。必要なIDを見つけて、その番号の紙を開けばよい。
+<figure class="journal-figure"><div class="diagram-stage">② 実際の収納 — すべてのTを数値の昇順で一か所に並べる</div><div class="filing-order"><div class="file-group"><b>T0</b><div class="file-tab">T0</div><small>最上位</small></div><div class="file-group"><b>T1</b><div class="file-tab">T1-0</div><div class="file-tab">T1-1</div><div class="file-tab">T1-2</div><small>歴史</small></div><div class="file-group"><b>T2</b><div class="file-tab">T2-0</div><div class="file-tab">T2-1</div><small>哲学</small></div><div class="file-group"><b>T3</b><div class="file-tab">T3-0</div><div class="file-tab">T3-1</div><small>中国史</small></div><div class="file-group"><b>…</b><div class="file-tab">T4 …</div><div class="file-tab">T10 …</div></div><div class="file-group"><b>T11</b><div class="file-tab">T11-0</div><div class="file-tab">T11-1</div><small>歴史哲学</small></div><div class="file-group"><b>T12</b><div class="file-tab">T12-0</div><div class="file-tab">T12-1</div><small>スピリチュアル史</small></div></div><div class="filing-direction">手前　<span>────────────────→</span>　奥</div><figcaption>収納順は T0 → T1 → T2 → T3 → … → T10 → T11 → T12。分類の階層を変更しても、この順序は変わらない。作成済みの紙だけを置く。</figcaption></figure>
+
+最初の図は**索引に書かれた分類の関係**、二番目の図は**実際の収納順**である。歴史 T1 に T3、T12、T11 が関連していても、紙は T3、T11、T12 のそれぞれの番号の位置に置く。必要なIDを見つけて、その番号の紙を開けばよい。
 
 ## 7. 分類を変える・増やす
 
 中国史 T3 がもともと最上位だった場合、T0 の中国史に線を引き、T1-0 に中国史 T3 を載せる。
 
-![紙を移さずに分類だけ変更する](figures/reclassify.svg)
+<figure class="journal-figure flow"><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">最上位</span></div>歴史　<span class="ref">T1</span><br>哲学　<span class="ref">T2</span><br><s>中国史　<span class="ref">T3</span></s></div><div class="guide-arrow"><span>記載を移す</span><b>→</b></div><div class="sheet "><div class="sheet-title"><span class="own">T1-0</span><span class="sheet-date">歴史</span></div>中国史　<span class="ref">T3</span></div></div><figcaption>T0 の記載を取り消し、T1-0 に T3 を書く。中国史の紙は元の位置のまま。</figcaption></figure>
 
 中国史の本文参照やページIDを変更する必要はない。反対に最上位へ戻したければ T0 に載せ直す。必要なら複数の分類の Tn-0 に同じ分類を載せられる。上位分類を新しく作り、その下へ既存分類を置くこともできる。
 
@@ -89,7 +91,7 @@ T0 には最上位の分類だけを書く。歴史 T1 の下に中国史 T3 を
 
 歴史を調べ直すときは、T0 から歴史 T1 へ進み、必要な索引ページを開いて A1(1) のような参照先を読む。
 
-![索引から元の記録を読み返す](figures/review.svg)
+<figure class="journal-figure "><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">最上位</span></div>歴史　<span class="ref">T1</span></div><div class="sheet "><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">A1(1)</span><br>ここまでのまとめ　<span class="ref">C1(1)</span></div><div class="sheet "><div class="sheet-title"><span class="own">C1</span><span class="sheet-date">2026-12-12</span></div><span class="ref">(1)</span> ここまでのまとめ：秦の統一<br><br>秦の統一は行政や文字にも及んだ。<br><br>参照：<span class="ref">A1(1)</span>、<span class="ref">B1(2)</span></div></div><figcaption>索引から元の記録や、別の日に書いたまとめへ進める。</figcaption></figure>
 
 中国史なら T1-0 → T3 → T3-1 と進む。日記を最初からすべて読み返す必要はない。
 
