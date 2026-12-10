@@ -87,8 +87,9 @@
     const serial = ++generation, lang = file.split("/")[0];
     currentFile = "";
     setNav(file);
-    paperCss.disabled = !file.includes("/paper-pkm/");
-    content.className = file.includes("/paper-pkm/") ? "paper-guide" : file.endsWith("/home.md") ? "home" : "article";
+    const paper = /\/(?:paper-pkm|journaling)\//.test(file);
+    paperCss.disabled = !paper;
+    content.className = paper ? "paper-guide" : file.includes("/the-note/") ? "article cui-guide" : file.endsWith("/home.md") ? "home" : "article";
     content.setAttribute("aria-busy", "true");
     content.textContent = {ja:"読み込み中…", en:"Loading…", ru:"Загрузка…"}[lang];
     try {
