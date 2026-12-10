@@ -20,7 +20,22 @@ When a synthesis is useful, write it and refer back to the original passages. Th
 
 ## On paper
 
-Put the date at the upper right and a page ID (such as A1 or A2) at the upper left. Write in sequence, mixing prose and diagrams freely. An index entry can be as simple as “Freedom and choice A13.” Leave the index at home if desired and add useful references later. Independent index IDs such as T-1 and T-2 allow categories to grow without encoding a fixed hierarchy. A synthesis may be written as part of ordinary journaling.
+Put the date at the upper right and a page ID (such as A1 or A2) at the upper left. Write in sequence, mixing prose and diagrams freely. A synthesis may be written as part of ordinary journaling.
+
+Each category in the index gets a number (T1, T2, T3…).
+
+- **T0**: only the top-level categories. Strike one through when it is no longer top-level.
+- **Tn-0**: only the categories under that category (an index of the index).
+- **Tn-1, Tn-2…**: the journal index itself — a keyword and its reference, such as “Freedom and choice A13.”
+
+```
+T1-0 History
+Chinese history T3
+History of spirituality T12
+Philosophy of history T11
+```
+
+Because the numbers never change, restructuring means writing one line in the new parent's Tn-0 and striking out the old entry. A category may be listed under more than one parent. Index cards or loose-leaf sheets let the pages stay in numerical order. The index does not need to travel with you.
 
 ## Digitally
 
