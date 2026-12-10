@@ -4,13 +4,15 @@
 
 日記、読書、学習、思索、疑問、図やウェビングを、話題ごとに分けずに書く。そして、必要な箇所を後から探せるようにする。
 
+この方法で使う紙は、日記・ジャーナリング本文・まとめ・トピックインデックス（T0、T1-0、T1-1など）を含めて、**すべて同じA4用紙（210 × 297 mm）**である。索引専用の小さなカードは使わない。
+
 このページでは紙を使って、手順を一つずつ説明する。デジタルで実践したい場合は [the-note（CUI版）の使い方](../the-note/guide.md) へ。
 
 ## 1. 紙に日付とページIDを書く
 
-まず紙を一枚用意する。右上に日付、左上にページIDを書く。最初の日付を A とし、その日の一枚目を A1、二枚目を A2 とする。次の日付は B1、B2……とする。
+まずA4用紙を一枚用意する。右上に日付、左上にページIDを書く。最初の日付を A とし、その日の一枚目を A1、二枚目を A2 とする。次の日付は B1、B2……とする。
 
-<figure class="journal-figure "><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><div class="blank-paper"></div></div><div class="sheet "><div class="sheet-title"><span class="own">A2</span><span class="sheet-date">2026-12-10</span></div><div class="blank-paper"></div></div><div class="sheet "><div class="sheet-title"><span class="own">B1</span><span class="sheet-date">2026-12-11</span></div><div class="blank-paper"></div></div></div><figcaption>A1、A2 は同じ日。日付が変わったら B1。紙はこの順に保管する。</figcaption></figure>
+<figure class="journal-figure "><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><div class="blank-paper"></div></div><div class="sheet "><div class="sheet-title"><span class="own">A2</span><span class="sheet-date">2026-12-10</span></div><div class="blank-paper"></div></div><div class="sheet "><div class="sheet-title"><span class="own">B1</span><span class="sheet-date">2026-12-11</span></div><div class="blank-paper"></div></div></div><figcaption>すべて同じA4用紙。A1、A2 は同じ日。日付が変わったら B1。紙はこの順に保管する。</figcaption></figure>
 
 IDはページを見つけるためのもの。話題や分類を表す番号ではない。
 
@@ -50,11 +52,11 @@ A1(1) と書けば A1 の一つ目の印、A1(2) なら二つ目の印を指す�
 
 ## 5. トピックインデックスに載せる
 
-ジャーナリング用の紙とは別に、話題別の索引を用意する。これをトピックインデックスと呼ぶ。
+ジャーナリング本文とは別のA4用紙に、話題別の索引を書く。これをトピックインデックスと呼ぶ。
 
 例えば歴史の分類に T1 というIDを割り当てる。T1-1 はその分類の最初の索引ページである。そこへキーワードと参照先を書く。
 
-<figure class="journal-figure flow"><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">A1(1)</span></div><div class="guide-arrow"><span>参照</span><b>→</b></div><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><span class="ref">(1)</span> 秦は各地を統一した。<br>文字や度量衡の統一も重要。<br><br>昼食を食べて散歩した。<br><br><span class="ref">(2)</span> 自由とは選べることなのか？</div></div><figcaption>索引にはキーワードと参照先を書く。元の紙を移さない。</figcaption></figure>
+<figure class="journal-figure flow"><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">A1(1)</span></div><div class="guide-arrow"><span>参照</span><b>→</b></div><div class="sheet "><div class="sheet-title"><span class="own">A1</span><span class="sheet-date">2026-12-10</span></div><span class="ref">(1)</span> 秦は各地を統一した。<br>文字や度量衡の統一も重要。<br><br>昼食を食べて散歩した。<br><br><span class="ref">(2)</span> 自由とは選べることなのか？</div></div><figcaption>左の索引も右の日記も同じA4用紙。索引にはキーワードと参照先を書く。元の紙を移さない。</figcaption></figure>
 
 自由については別の分類（例えば T2 哲学）に載せられる。T2-1 に「自由と選択　A1(2)」と書けばよい。
 
@@ -65,7 +67,7 @@ A1(1) と書けば A1 の一つ目の印、A1(2) なら二つ目の印を指す�
 
 ### 紙はすべてT番号順に並べる
 
-トピックインデックスの紙は一か所にまとめ、**T番号の数値の昇順**に並べる。例えば T0、T1-0、T1-1、T1-2、T2-0、T2-1、T3-0、T3-1……という順序である。T10 は T9 の後に置く。まだ作っていない紙は飛ばしてよい。
+トピックインデックスもすべてA4用紙である。分類を細分化しても紙の大きさは変えない。Tの紙は一か所にまとめ、**T番号の数値の昇順**に並べる。例えば T0、T1-0、T1-1、T1-2、T2-0、T2-1、T3-0、T3-1……という順序である。T10 は T9 の後に置く。まだ作っていない紙は飛ばしてよい。
 
 T1、T2、T3……は分類ごとの固定IDであり、末尾の番号はその分類内でのページ番号である。T1-0 は下位分類への索引、T1-1 以降はジャーナリング本文への索引として用いる。
 
@@ -75,7 +77,7 @@ T0 には最上位の分類だけを書く。歴史 T1 の下に中国史 T3 を
 
 <figure class="journal-figure"><div class="diagram-stage">① 分類の関係 — 索引に分類IDを書く</div><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">最上位</span></div>歴史　<span class="ref">T1</span><br>哲学　<span class="ref">T2</span></div><div class="sheet "><div class="sheet-title"><span class="own">T1-0</span><span class="sheet-date">歴史</span></div>中国史　<span class="ref">T3</span><br>スピリチュアル史　<span class="ref">T12</span><br>歴史哲学　<span class="ref">T11</span></div><div class="sheet "><div class="sheet-title"><span class="own">T3-0</span><span class="sheet-date">中国史</span></div>下位分類を必要に応じて書く。</div></div><figcaption>T1-0 から T3 を参照する。T3 の紙自体が T1 の中に入るわけではない。</figcaption></figure>
 
-<figure class="journal-figure"><div class="diagram-stage">② 実際の収納 — すべてのTを数値の昇順で一か所に並べる</div><div class="filing-order"><div class="file-group"><b>T0</b><div class="file-tab">T0</div><small>最上位</small></div><div class="file-group"><b>T1</b><div class="file-tab">T1-0</div><div class="file-tab">T1-1</div><div class="file-tab">T1-2</div><small>歴史</small></div><div class="file-group"><b>T2</b><div class="file-tab">T2-0</div><div class="file-tab">T2-1</div><small>哲学</small></div><div class="file-group"><b>T3</b><div class="file-tab">T3-0</div><div class="file-tab">T3-1</div><small>中国史</small></div><div class="file-group"><b>…</b><div class="file-tab">T4 …</div><div class="file-tab">T10 …</div></div><div class="file-group"><b>T11</b><div class="file-tab">T11-0</div><div class="file-tab">T11-1</div><small>歴史哲学</small></div><div class="file-group"><b>T12</b><div class="file-tab">T12-0</div><div class="file-tab">T12-1</div><small>スピリチュアル史</small></div></div><div class="filing-direction">手前　<span>────────────────→</span>　奥</div><figcaption>収納順は T0 → T1 → T2 → T3 → … → T10 → T11 → T12。分類の階層を変更しても、この順序は変わらない。作成済みの紙だけを置く。</figcaption></figure>
+<figure class="journal-figure"><div class="diagram-stage">② 実際の収納 — A4用紙をT番号の昇順で並べる</div><div class="filing-direction">手前から奥へ →（横にスクロールすると続きを見られる）</div><div class="a4-filing-order" role="region" aria-label="A4用紙の収納順" tabindex="0"><div class="sheet"><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">最上位</span></div>歴史　<span class="ref">T1</span><br>哲学　<span class="ref">T2</span></div><div class="sheet"><div class="sheet-title"><span class="own">T1-0</span><span class="sheet-date">歴史</span></div>中国史　<span class="ref">T3</span><br>スピリチュアル史　<span class="ref">T12</span><br>歴史哲学　<span class="ref">T11</span></div><div class="sheet"><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">A1(1)</span></div><div class="sheet"><div class="sheet-title"><span class="own">T1-2</span><span class="sheet-date">歴史</span></div>索引の続き</div><div class="sheet"><div class="sheet-title"><span class="own">T2-0</span><span class="sheet-date">哲学</span></div>下位分類</div><div class="sheet"><div class="sheet-title"><span class="own">T2-1</span><span class="sheet-date">哲学</span></div>自由と選択　<span class="ref">A1(2)</span></div><div class="sheet"><div class="sheet-title"><span class="own">T3-0</span><span class="sheet-date">中国史</span></div>下位分類</div><div class="sheet"><div class="sheet-title"><span class="own">T3-1</span><span class="sheet-date">中国史</span></div>中国史の索引</div><div class="a4-filing-gap" aria-label="T4からT10の用紙を省略">…<small>T4〜T10</small></div><div class="sheet"><div class="sheet-title"><span class="own">T11-0</span><span class="sheet-date">歴史哲学</span></div>下位分類</div><div class="sheet"><div class="sheet-title"><span class="own">T11-1</span><span class="sheet-date">歴史哲学</span></div>索引</div><div class="sheet"><div class="sheet-title"><span class="own">T12-0</span><span class="sheet-date">スピリチュアル史</span></div>下位分類</div><div class="sheet"><div class="sheet-title"><span class="own">T12-1</span><span class="sheet-date">スピリチュアル史</span></div>索引</div></div><figcaption>一枚一枚が日記と同じA4用紙。T0 → T1-0 → T1-1 → T1-2 → T2-0 → T2-1 → T3-0 → T3-1 → … → T11 → T12 の順に置く。中国史が歴史の下位分類でも、T3の紙はT2の後に置く。作成済みの紙だけを並べる。</figcaption></figure>
 
 最初の図は**索引に書かれた分類の関係**、二番目の図は**実際の収納順**である。歴史 T1 に T3、T12、T11 が関連していても、紙は T3、T11、T12 のそれぞれの番号の位置に置く。必要なIDを見つけて、その番号の紙を開けばよい。
 
@@ -91,7 +93,7 @@ T0 には最上位の分類だけを書く。歴史 T1 の下に中国史 T3 を
 
 歴史を調べ直すときは、T0 から歴史 T1 へ進み、必要な索引ページを開いて A1(1) のような参照先を読む。
 
-<figure class="journal-figure "><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">最上位</span></div>歴史　<span class="ref">T1</span></div><div class="sheet "><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">A1(1)</span><br>ここまでのまとめ　<span class="ref">C1(1)</span></div><div class="sheet "><div class="sheet-title"><span class="own">C1</span><span class="sheet-date">2026-12-12</span></div><span class="ref">(1)</span> ここまでのまとめ：秦の統一<br><br>秦の統一は行政や文字にも及んだ。<br><br>参照：<span class="ref">A1(1)</span>、<span class="ref">B1(2)</span></div></div><figcaption>索引から元の記録や、別の日に書いたまとめへ進める。</figcaption></figure>
+<figure class="journal-figure "><div class="sheets"><div class="sheet "><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">最上位</span></div>歴史　<span class="ref">T1</span></div><div class="sheet "><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">A1(1)</span><br>ここまでのまとめ　<span class="ref">C1(1)</span></div><div class="sheet "><div class="sheet-title"><span class="own">C1</span><span class="sheet-date">2026-12-12</span></div><span class="ref">(1)</span> ここまでのまとめ：秦の統一<br><br>秦の統一は行政や文字にも及んだ。<br><br>参照：<span class="ref">A1(1)</span>、<span class="ref">B1(2)</span></div></div><figcaption>索引もまとめも同じA4用紙。索引から元の記録や、別の日に書いたまとめへ進める。</figcaption></figure>
 
 中国史なら T1-0 → T3 → T3-1 と進む。日記を最初からすべて読み返す必要はない。
 
