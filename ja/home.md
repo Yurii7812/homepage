@@ -2,11 +2,11 @@
 
 ## ジャーナリング
 
-[ジャーナリングという思想](journaling/guide.md)  
-思考の流れを止めずに書く。知識管理はその結果として生まれる。
+[ジャーナリング式PKM — 紙での実践](journaling/guide.md)  
+日付とページID、参照、トピックインデックスを図解付きで一つずつ学ぶ。
 
-[the-note — ジャーナリングのためのノートアプリ](the-note/guide.md) · [GitHub](https://github.com/Yurii7812/the-note)  
-日付ごとの記録と、後から付ける印・索引を中心にした Vim の小さなノートアプリ。
+[the-note — CUI版の使い方](the-note/guide.md) · [GitHub](https://github.com/Yurii7812/the-note)  
+Vimでの日付ノート、印、分類、検索、リンクなどの操作をステップごとに図解する。
 
 ## その他
 
