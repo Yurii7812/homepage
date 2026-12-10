@@ -14,9 +14,24 @@
 .journal-figure.flow .sheets{grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr);align-items:center}
 .guide-arrow{display:flex;flex-direction:column;align-items:center;color:var(--green);font-size:.73rem;text-align:center}
 .guide-arrow b{font-size:1.8rem;font-weight:400;line-height:1}
-.filing-order{display:flex;align-items:stretch;gap:5px;overflow-x:auto;padding:5px 2px 12px}
-.file-group{flex:1 0 83px;min-width:0;border:1px solid #9eac9f;background:#dfe9de;padding:6px;border-radius:4px;display:flex;flex-direction:column;gap:4px;color:var(--blue)}
-.file-group b{text-align:center;font-size:1rem}.file-group small{margin-top:auto;font-size:.68rem;line-height:1.4;text-align:center;padding-top:6px}
-.file-tab{border:1px solid #9eac9f;border-left:4px solid #91a697;background:var(--paper);padding:6px 4px;font:700 .8rem monospace;box-shadow:1px 2px #bdcabe}
 .filing-direction{font-size:.8rem;color:var(--green);display:flex;align-items:center;justify-content:space-between;gap:5px}.filing-direction span{overflow:hidden;white-space:nowrap;flex:1;text-align:center}
-@media(max-width:500px){.journal-figure .sheet{aspect-ratio:auto;min-height:160px}.journal-figure.flow .sheets{grid-template-columns:minmax(0,1fr) 35px minmax(0,1fr)}.journal-figure.paired .sheets{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.journal-figure .sheet-date{font-size:.65rem}.file-group{flex-basis:78px}}
+
+
+/* Every sheet in the current journaling guide is the same scale and A4 aspect ratio.
+   Keep the original paper-PKM article's styles independent. */
+.journal-figure{--a4-width:210px;--a4-height:297px}
+.journal-figure .sheets{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px}
+.journal-figure .sheet{box-sizing:border-box;flex:0 0 var(--a4-width);width:var(--a4-width);max-width:none;min-width:var(--a4-width);height:var(--a4-height);min-height:var(--a4-height);max-height:var(--a4-height);aspect-ratio:210/297;padding:11px;line-height:1.55;font-size:12px;overflow-wrap:anywhere;overflow:hidden;box-shadow:1px 2px 0 #d6dfd5}
+.journal-figure .sheet-title{flex-wrap:nowrap;align-items:flex-start;gap:5px;margin-bottom:9px}
+.journal-figure .sheet .own{font-size:15px;white-space:nowrap}
+.journal-figure .sheet-date{font-size:10px;line-height:1.45;text-align:right;max-width:65%}
+.journal-figure .blank-paper{height:80%;min-height:0}
+.journal-figure .mini-web span{padding:4px 8px}
+.journal-figure.paired .sheets,.journal-figure.flow .sheets{display:flex;align-items:center;justify-content:center}
+.journal-figure .guide-explain{flex:0 1 245px;min-width:160px}
+.journal-figure .guide-arrow{flex:0 0 44px}
+.a4-filing-order{display:flex;flex-wrap:nowrap;align-items:flex-start;gap:12px;overflow-x:auto;overflow-y:hidden;padding:6px 3px 13px;scroll-snap-type:x proximity;scrollbar-color:#91a697 #dfe9de}
+.a4-filing-order>.sheet{scroll-snap-align:start}
+.a4-filing-gap{flex:0 0 60px;height:var(--a4-height);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:1.8rem;color:var(--green)}
+.a4-filing-gap small{font-size:10px;white-space:nowrap}
+@media(max-width:520px){.journal-figure .sheets{gap:12px;flex-direction:column}.journal-figure .sheet{flex:0 0 auto}.journal-figure .guide-explain{flex:0 0 auto;min-width:0;width:100%;max-width:var(--a4-width)}.journal-figure .guide-arrow{flex:0 0 auto;min-height:36px}.journal-figure .guide-arrow b{transform:rotate(90deg)}.a4-filing-order>.sheet{flex:0 0 var(--a4-width)}}
