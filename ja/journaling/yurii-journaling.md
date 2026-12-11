@@ -73,7 +73,7 @@
 
 ### 1. 日付とページIDを書いて、そのまま書く
 
-右上の空いているところに日付（タイムスタンプでもよい。なければ赤で年月日）、左上にページIDを書く。ページIDは、日付ごとの系列を表す文字（A、B、C……）とページ番号でできている。日付が変わったら新しい系列にする。ただし新しいページから始める必要はなく、空いているところに新しい日付を書いて続けてよい。
+右上の空いているところに日付（タイムスタンプでもよい。なければ赤で年月日）、左上にページIDを書く。ページIDは、ページ番号と、日付ごとの系列を表す文字（A、B、C……）でできている。1A は系列Aの1ページ目である。ページIDは青で書き、棒線は付けない。日付が変わったら新しい系列にする。ただし新しいページから始める必要はなく、空いているところに新しい日付を書いて続けてよい。
 
 <figure class="journal-figure"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1A</span><span class="sheet-date" style="color:#a3242d">2026-12-11</span></div>中国史の本を読んだ。<br>秦は各地を統一した。<br><br>散歩した。雨上がりの匂い。<br><br>自由とは選べることなのか？</div></div><figcaption>話題が変わっても同じ紙に続ける。題や分類は考えない。</figcaption></figure>
 
@@ -85,18 +85,22 @@
 
 <figure class="journal-figure paired"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1A</span><span class="sheet-date" style="color:#a3242d">2026-12-11</span></div>文1　<span class="ref underline">1</span><br><br>（別の話）<br><br><span class="ref">1 →</span> 文2　<span class="ref underline">2</span><br><span class="ref">2 →</span> 文3<br><br>文4 <span class="ref">→ 1</span></div><div class="guide-explain"><p><span class="ref">1 →</span> 文2 は <span class="ref underline">1</span> からの続き。</p><p>文2をさらに前提にするなら、文2にも <span class="ref underline">2</span> を付けて続ける。</p><p>文4 <span class="ref">→ 1</span> は「詳しくは <span class="ref underline">1</span> を見て」。</p></div></div><figcaption>文中番号は下線付きの赤い数字。番号・下線・矢印は赤。矢印は適宜。番号だけでは何の話かは分からないが、それでよい。</figcaption></figure>
 
-別のページの位置を指すときは、文中番号・系列・ページ番号を並べ、真ん中の系列（またはトピック番号）の上に棒線を引く。例えば <span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span> は「Aの1ページ目の文中番号1」。トピックインデックスに書くIDは赤で書く。一方、ジャーナリングの本文の中で別の箇所のIDを書くときは、赤ではなく普通の青で書けばよく、矢印も付けなくてよい。デジタルで書き表すときは、棒線の代わりに `1:A:1` のようにコロンで囲む（コロンで囲まれたところが、紙で上に棒線を引くところ）。
+別の箇所を指すときは、ページIDに文中番号を続けて書く。例えば 1A2 は「1Aの文中番号2」である。ジャーナリングの本文の中で書くときは普通の青でよく、矢印も付けなくてよい。トピックインデックスに書くときは赤で書く。
 
 ### 3. トピックインデックスに載せる
 
 トピックインデックスは、純粋に分類のための索引である。本文の置き場所ではない。キーワードと参照先を書き、キーワード以外の説明はなるべく書かない。上から下へ追記するので、紙では下ほど新しい。
 
-- **T0（キーワード層）**　思いついたキーワードと参照先をどんどん書く。雑然としていてよい。キーワードはある程度広めに取り、関係するものは赤ペンでつなぐ。「今意識すること」のような話題も、まとめとしてT0に書けばよい。
-- **T1以降（分類・まとめ層）**　T0の中で同じものについてよく書くようになったら、分類として独立させる。こちらは文章を使ってもよく、キーワードと参照先をきちんと載せる。T1-1、T1-2……がその分類の索引ページ、T1-0 はその下位のTの一覧（埋まったら T1-0:2）。
+トピックインデックスは本文とは別のA4用紙に書き、分類ごとにトピック番号（0、1、2……）を割り当てる。左上のページIDは、ページ番号とトピック番号を並べ、トピック番号の上に棒線を引く。トピック0の1ページ目なら 1<span style="text-decoration:overline;text-decoration-thickness:2px">0</span> と書く。青で書く。棒線は、ジャーナリング本文のページIDと区別するための印である。
 
-<figure class="journal-figure flow"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">キーワード層</span></div>秦の統一　<span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span><br>自由と選択　<span class="ref">3<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span><br>トピックインデックス　<span class="ref">2<span style="text-decoration:overline;text-decoration-thickness:2px">B</span>2</span><br>今意識することまとめ　<span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">C</span>1</span></div><div class="guide-arrow"><span>よく出る話題を</span><b>→</b></div><div class="sheet"><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span><br>ここまでのまとめ　<span class="ref">2<span style="text-decoration:overline;text-decoration-thickness:2px">D</span>3</span></div></div><figcaption>T0 は雑然としていてよい。まとまってきた話題を T1 以降の分類に載せる。トピックインデックスのIDは赤で書き、中央の文字の上に棒線を引く。</figcaption></figure>
+- **トピック0（キーワード層）**　思いついたキーワードと参照先をどんどん書く。雑然としていてよい。キーワードはある程度広めに取り、関係するものは赤ペンでつなぐ。「今意識すること」のような話題も、まとめとしてトピック0に書けばよい。
+- **トピック1以降（分類・まとめ層）**　トピック0の中で同じものについてよく書くようになったら、新しいトピック番号を割り当てて分類として独立させる。こちらは文章を使ってもよく、キーワードと参照先をきちんと載せる。
 
-まとめを書きたくなったら、ジャーナリング本文の中に書く。出先でも同じで、まとめは日記に書き、キーワードはT0に書けばよい。トピックインデックスに「ここまでのまとめ」とその参照先を載せることもできる。トピックインデックスの中の位置を指すときも同じ形で、真ん中にトピック番号を置く（デジタル表記で `1:0:1` なら T0 の1ページ目の文中番号1）。
+トピックインデックスに書く参照先（ID）は赤で書く。
+
+<figure class="journal-figure flow"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1<span style="text-decoration:overline;text-decoration-thickness:2px">0</span></span><span class="sheet-date">キーワード層</span></div>秦の統一　<span class="ref">1A1</span><br>自由と選択　<span class="ref">1A3</span><br>トピックインデックス　<span class="ref">2B2</span><br>今意識することまとめ　<span class="ref">1C1</span></div><div class="guide-arrow"><span>よく出る話題を</span><b>→</b></div><div class="sheet"><div class="sheet-title"><span class="own">1<span style="text-decoration:overline;text-decoration-thickness:2px">1</span></span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">1A1</span><br>ここまでのまとめ　<span class="ref">3D2</span></div></div><figcaption>左上のページIDは青。トピック番号の上に棒線を引く（左は「トピック0の1ページ目」、右は「トピック1の1ページ目」）。トピックインデックスに書く参照先は赤。</figcaption></figure>
+
+まとめを書きたくなったら、ジャーナリング本文の中に書く。出先でも同じで、まとめは日記に書き、キーワードはトピック0に書けばよい。トピックインデックスに「ここまでのまとめ」とその参照先を載せることもできる。トピックインデックスの中の位置を指すときも同じで、ページIDに文中番号を続ける（1<span style="text-decoration:overline;text-decoration-thickness:2px">0</span>1 ＝トピック0の1ページ目の文中番号1）。デジタルで書き表すときは、棒線の代わりにトピック番号をコロンで囲み、`1:0:1` と書く。
 
 ### 4. 出先で書く
 
@@ -115,7 +119,7 @@
 - **分けるか分けないかのトレードオフ。** 分類ごとに紙を分ければ一覧性は上がるが、余白と持ち運びの問題が出る。分けなければ余白は減るが、一覧性が失われる。
 - **出先問題。** 既存の分類の索引を持っていない出先では、その分類を書き足せない。同じ話題のために新しい索引を作ると、古い索引の余白が無駄になる。過去の情報を参照できないのは紙の制約として受け入れられるが、新しい構造化すらできないのは別の問題である。
 - **上から下に並べることの限界。** キーワードを上から下へ羅列する形式では、似たもの同士の「まとまり」を作りにくい。紙を4分割して似たものを入れる、似たものは横へ広げるなど、上から下に限らない形式を検討している。まとまりができたら、それを個別のトピックインデックスに文中番号で載せればよい、という方向に傾いている。
-- **再帰性。** T0でもT1以降でも、さらに細分化した索引でも、まとまりを作って下位の索引へ移すという同じ方法を使えるようにしたい。その具体的なやり方はまだ決まっていない。
+- **再帰性。** トピック0でもトピック1以降でも、さらに細分化した索引でも、まとまりを作って下位の索引へ移すという同じ方法を使えるようにしたい。その具体的なやり方はまだ決まっていない。
 
 このほか、ページIDや参照の表記の細部も、実践しながら調整している。
 
