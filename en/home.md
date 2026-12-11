@@ -2,6 +2,9 @@
 
 ## Journaling
 
+[Yurii-style Journaling — philosophy and practice](journaling/yurii-journaling.md)  
+The philosophy, practice on paper and digital practice in one page (2026-12-12).
+
 [A philosophy of journaling](journaling/guide.md)  
 Write without interrupting the flow of thought. Knowledge management emerges from that process.
 

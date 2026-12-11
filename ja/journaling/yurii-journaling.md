@@ -12,6 +12,8 @@
 
 </nav>
 
+[English](../../en/journaling/yurii-journaling.md) · [Русский](../../ru/journaling/yurii-journaling.md)
+
 関連：[複雑さの魅力から目覚めて（思想に至った経緯）](philosophy.md) · [紙での実践（12月10日版）](guide.md) · [the-note — CUI版の使い方](../the-note/guide.md)
 
 ## 序章　ジャーナリングという思想
@@ -77,11 +79,13 @@
 
 ### 2. 文中番号で位置を示し、離れた文をつなぐ
 
-あとで参照したい箇所や、続きを書きたい箇所に (1)、(2) のような文中番号を付ける。続きを書くときは番号から文へ、詳しくは別の箇所を見てほしいときは文から番号へ、矢印を書く。
+あとで参照したい箇所や、続きを書きたい箇所に文中番号を付ける。文中番号は数字の下に棒線を引いたもの（<span class="ref underline">1</span>、<span class="ref underline">2</span>）で、数字も棒線も赤で書く。以前の (1) のような括弧は使わない。
 
-<figure class="journal-figure paired"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1A</span><span class="sheet-date" style="color:#a3242d">2026-12-11</span></div>文1　<span class="ref">(1)</span><br><br>（別の話）<br><br><span class="ref">(1) →</span> 文2　<span class="ref">(2)</span><br><span class="ref">(2) →</span> 文3<br><br>文4 <span class="ref">→ (1)</span></div><div class="guide-explain"><p><span class="ref">(1) →</span> 文2 は (1) の続き。</p><p>文2をさらに前提にするなら、文2にも (2) を付けて続ける。</p><p>文4 <span class="ref">→ (1)</span> は「詳しくは (1) を見て」。</p></div></div><figcaption>番号だけでは何の話かは分からないが、それでよい。</figcaption></figure>
+そこからの続きであることを示すときは、赤で「1 →」と書いてから文を書く（または「← 1」）。詳しくは別の箇所を見てほしいときは、文の後に赤で「→ 1」と書く。矢印も赤である。
 
-別のページの位置を指すときは、文中番号・系列・ページ番号を組み合わせる。紙では系列（またはトピック番号）の上に棒を引き、デジタルで書き表すときは `1:A:1` のようにコロンで囲む。左が文中番号、棒の付いた中央が系列（またはトピック番号）、右がページ番号である。
+<figure class="journal-figure paired"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">1A</span><span class="sheet-date" style="color:#a3242d">2026-12-11</span></div>文1　<span class="ref underline">1</span><br><br>（別の話）<br><br><span class="ref">1 →</span> 文2　<span class="ref underline">2</span><br><span class="ref">2 →</span> 文3<br><br>文4 <span class="ref">→ 1</span></div><div class="guide-explain"><p><span class="ref">1 →</span> 文2 は <span class="ref underline">1</span> からの続き。</p><p>文2をさらに前提にするなら、文2にも <span class="ref underline">2</span> を付けて続ける。</p><p>文4 <span class="ref">→ 1</span> は「詳しくは <span class="ref underline">1</span> を見て」。</p></div></div><figcaption>文中番号は下線付きの赤い数字。番号・下線・矢印はすべて赤。番号だけでは何の話かは分からないが、それでよい。</figcaption></figure>
+
+別のページの位置を指すときは、文中番号・系列・ページ番号を並べ、真ん中の系列（またはトピック番号）の上に棒線を引く。例えば <span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span> は「Aの1ページ目の文中番号1」。すべて赤で書く。デジタルで書き表すときは、棒線の代わりに `1:A:1` のようにコロンで囲む（コロンで囲まれたところが、紙で上に棒線を引くところ）。
 
 ### 3. トピックインデックスに載せる
 
@@ -90,9 +94,9 @@
 - **T0（キーワード層）**　思いついたキーワードと参照先をどんどん書く。雑然としていてよい。キーワードはある程度広めに取り、関係するものは赤ペンでつなぐ。「今意識すること」のような話題も、まとめとしてT0に書けばよい。
 - **T1以降（分類・まとめ層）**　T0の中で同じものについてよく書くようになったら、分類として独立させる。こちらは文章を使ってもよく、キーワードと参照先をきちんと載せる。T1-1、T1-2……がその分類の索引ページ、T1-0 はその下位のTの一覧（埋まったら T1-0:2）。
 
-<figure class="journal-figure flow"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">キーワード層</span></div>秦の統一　<span class="ref">1:A:1</span><br>自由と選択　<span class="ref">3:A:1</span><br>トピックインデックス　<span class="ref">2:B:2</span><br>今意識することまとめ　<span class="ref">1:C:1</span></div><div class="guide-arrow"><span>よく出る話題を</span><b>→</b></div><div class="sheet"><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">1:A:1</span><br>ここまでのまとめ　<span class="ref">2:D:3</span></div></div><figcaption>T0 は雑然としていてよい。まとまってきた話題を T1 以降の分類に載せる（例の参照はデジタル表記。紙では中央の文字に棒を引く）。</figcaption></figure>
+<figure class="journal-figure flow"><div class="sheets"><div class="sheet"><div class="sheet-title"><span class="own">T0</span><span class="sheet-date">キーワード層</span></div>秦の統一　<span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span><br>自由と選択　<span class="ref">3<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span><br>トピックインデックス　<span class="ref">2<span style="text-decoration:overline;text-decoration-thickness:2px">B</span>2</span><br>今意識することまとめ　<span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">C</span>1</span></div><div class="guide-arrow"><span>よく出る話題を</span><b>→</b></div><div class="sheet"><div class="sheet-title"><span class="own">T1-1</span><span class="sheet-date">歴史</span></div>秦の統一　<span class="ref">1<span style="text-decoration:overline;text-decoration-thickness:2px">A</span>1</span><br>ここまでのまとめ　<span class="ref">2<span style="text-decoration:overline;text-decoration-thickness:2px">D</span>3</span></div></div><figcaption>T0 は雑然としていてよい。まとまってきた話題を T1 以降の分類に載せる。参照は赤で、中央の文字の上に棒線を引く。</figcaption></figure>
 
-まとめを書きたくなったら、ジャーナリング本文の中に書く。出先でも同じで、まとめは日記に書き、キーワードはT0に書けばよい。トピックインデックスに「ここまでのまとめ」とその参照先を載せることもできる。
+まとめを書きたくなったら、ジャーナリング本文の中に書く。出先でも同じで、まとめは日記に書き、キーワードはT0に書けばよい。トピックインデックスに「ここまでのまとめ」とその参照先を載せることもできる。トピックインデックスの中の位置を指すときも同じ形で、真ん中にトピック番号を置く（デジタル表記で `1:0:1` なら T0 の1ページ目の文中番号1）。
 
 ### 4. 出先で書く
 

@@ -21,7 +21,7 @@
   }
   function setNav(file) {
     const lang = file.split("/")[0], rest = file.slice(3);
-    const paired = /^(home\.md|archive\.md|(?:paper-pkm|yuriinote|brainstorm-philosophy|brainstorm-language-learning|journaling|the-note)\/guide\.md)$/.test(rest);
+    const paired = /^(home\.md|archive\.md|(?:paper-pkm|yuriinote|brainstorm-philosophy|brainstorm-language-learning|journaling|the-note)\/guide\.md|journaling\/yurii-journaling\.md)$/.test(rest);
     document.documentElement.lang = lang;
     try { localStorage.setItem("lang", lang); } catch {}
     nav.replaceChildren();
