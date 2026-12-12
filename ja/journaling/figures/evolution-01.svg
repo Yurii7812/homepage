@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="470" viewBox="0 0 600 470" role="img" aria-label="知識の配置から思考の自由へ至る問題意識の変遷"><style>svg text{font-family:system-ui,-apple-system,'Hiragino Sans','Yu Gothic',Meiryo,sans-serif;fill:#272c2a;font-size:19px}
+svg .small{font-size:16px;fill:#606762}
+svg .tiny{font-size:14px;fill:#606762}
+svg .label{font-size:19px;font-weight:650}
+svg .accent{fill:#395c50;font-weight:650}
+svg .red{fill:#a3433d}
+svg .line{stroke:#82958b;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg .light{stroke:#cbd1c9;stroke-width:1.4;fill:none}
+svg .dash{stroke:#a3433d;stroke-width:1.6;stroke-dasharray:5 5;fill:none}
+svg .node{fill:#eef1eb;stroke:#a8b8ac;stroke-width:1.2}
+svg .sheet{fill:#fffefa;stroke:#b6beb2;stroke-width:1.3}
+svg .dot{fill:#395c50}
+svg .focus{fill:#a3433d}</style>
+<path class="line" d="M48 40V410"/><g class="dot"><circle cx="48" cy="42" r="5"/><circle cx="48" cy="117" r="5"/><circle cx="48" cy="192" r="5"/><circle cx="48" cy="267" r="5"/><circle cx="48" cy="342" r="5"/></g><circle cx="48" cy="417" r="7" class="focus"/>
+<text x="75" y="36" class="label">ツェッテルカステン・PKM</text><text x="75" y="61" class="small">知識をつなぎ、再利用したい</text>
+<text x="75" y="111" class="label">A4・ダブルインデックス</text><text x="75" y="136" class="small">思考を切らず、後から探せるように</text>
+<text x="75" y="186" class="label">ブレスト</text><text x="75" y="211" class="small">保存や分類より、まず考える</text>
+<text x="75" y="261" class="label">ウェビング</text><text x="75" y="286" class="small">構造は後から見つける</text>
+<text x="75" y="336" class="label">ジャーナリング</text><text x="75" y="361" class="small">書く場所を選ばなくてよい</text>
+<text x="75" y="411" class="accent">自由自在のために・統合のために</text><text x="75" y="436" class="small">方法を目的に従わせる</text>
+</svg>

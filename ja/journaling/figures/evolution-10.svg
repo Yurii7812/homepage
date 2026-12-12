@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="335" viewBox="0 0 600 335" role="img" aria-label="デジタルジャーナルの本文から後でブロックを見つけ、検索やグループに利用する構想"><style>svg text{font-family:system-ui,-apple-system,'Hiragino Sans','Yu Gothic',Meiryo,sans-serif;fill:#272c2a;font-size:19px}
+svg .small{font-size:16px;fill:#606762}
+svg .tiny{font-size:14px;fill:#606762}
+svg .label{font-size:19px;font-weight:650}
+svg .accent{fill:#395c50;font-weight:650}
+svg .red{fill:#a3433d}
+svg .line{stroke:#82958b;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg .light{stroke:#cbd1c9;stroke-width:1.4;fill:none}
+svg .dash{stroke:#a3433d;stroke-width:1.6;stroke-dasharray:5 5;fill:none}
+svg .node{fill:#eef1eb;stroke:#a8b8ac;stroke-width:1.2}
+svg .sheet{fill:#fffefa;stroke:#b6beb2;stroke-width:1.3}
+svg .dot{fill:#395c50}
+svg .focus{fill:#a3433d}</style><rect x="15" y="15" width="330" height="292" rx="4" class="sheet"/><text x="35" y="48" class="label">12月13日</text><path class="light" d="M35 63H325"/><text x="35" y="91" class="small">読書中に考えたこと…</text><path class="light" d="M35 109H296"/><text x="35" y="139" class="accent">数学の教え方について</text><text x="35" y="165" class="small">理解と記憶の違いは…</text><path class="light" d="M35 182H296M35 207H325"/><text x="35" y="237" class="small">別の疑問が浮かんだ。</text><path class="line" d="M35 257V280"/><path class="dash" d="M345 150H395"/><g text-anchor="middle"><text x="480" y="70" class="label">全文検索</text><text x="480" y="150" class="accent">ブロック参照</text><text x="480" y="230" class="label">グループ</text></g><path class="line" d="M480 82V127M480 164V211"/><text x="300" y="328" text-anchor="middle" class="tiny">書いた本文はそのまま。必要な部分を利用する。</text></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320" role="img" aria-label="過去のネットワーク内の配置を選ぶ方法と現在の末尾に書く方法の比較"><style>svg text{font-family:system-ui,-apple-system,'Hiragino Sans','Yu Gothic',Meiryo,sans-serif;fill:#272c2a;font-size:19px}
+svg .small{font-size:16px;fill:#606762}
+svg .tiny{font-size:14px;fill:#606762}
+svg .label{font-size:19px;font-weight:650}
+svg .accent{fill:#395c50;font-weight:650}
+svg .red{fill:#a3433d}
+svg .line{stroke:#82958b;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg .light{stroke:#cbd1c9;stroke-width:1.4;fill:none}
+svg .dash{stroke:#a3433d;stroke-width:1.6;stroke-dasharray:5 5;fill:none}
+svg .node{fill:#eef1eb;stroke:#a8b8ac;stroke-width:1.2}
+svg .sheet{fill:#fffefa;stroke:#b6beb2;stroke-width:1.3}
+svg .dot{fill:#395c50}
+svg .focus{fill:#a3433d}</style><text x="18" y="25" class="label">構造の中に置く</text><g class="line"><path d="M72 70L175 55L270 97L390 55L510 82M72 70L140 134L270 97L340 136L510 82M175 55L140 134M390 55L340 136"/></g><g class="dot"><circle cx="72" cy="70" r="8"/><circle cx="175" cy="55" r="8"/><circle cx="270" cy="97" r="8"/><circle cx="390" cy="55" r="8"/><circle cx="510" cy="82" r="8"/><circle cx="140" cy="134" r="8"/><circle cx="340" cy="136" r="8"/></g><circle cx="455" cy="142" r="8" class="focus"/><path class="dash" d="M455 142L390 55M455 142L510 82M455 142L340 136"/><text x="475" y="149" class="small red">どこ？</text><path class="light" d="M15 178H585"/><text x="18" y="211" class="label">今の続きに書く</text><path class="line" d="M38 259H562l-9-6m9 6-9 6"/><g class="node"><rect x="47" y="239" width="41" height="40" rx="2"/><rect x="113" y="239" width="41" height="40" rx="2"/><rect x="179" y="239" width="41" height="40" rx="2"/><rect x="245" y="239" width="41" height="40" rx="2"/><rect x="311" y="239" width="41" height="40" rx="2"/><rect x="377" y="239" width="41" height="40" rx="2"/></g><rect x="465" y="235" width="49" height="48" rx="2" fill="#f5e8e2" stroke="#a3433d"/><text x="489" y="265" text-anchor="middle" class="red label">今</text><text x="47" y="308" class="small">過去</text><text x="514" y="308" class="small" text-anchor="end">ここに書けばよい</text></svg>

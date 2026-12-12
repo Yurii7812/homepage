@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="キーワードを自由に書く段階と、それらの関係を後から線でつなぐ段階の比較"><style>svg text{font-family:system-ui,-apple-system,'Hiragino Sans','Yu Gothic',Meiryo,sans-serif;fill:#272c2a;font-size:19px}
+svg .small{font-size:16px;fill:#606762}
+svg .tiny{font-size:14px;fill:#606762}
+svg .label{font-size:19px;font-weight:650}
+svg .accent{fill:#395c50;font-weight:650}
+svg .red{fill:#a3433d}
+svg .line{stroke:#82958b;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg .light{stroke:#cbd1c9;stroke-width:1.4;fill:none}
+svg .dash{stroke:#a3433d;stroke-width:1.6;stroke-dasharray:5 5;fill:none}
+svg .node{fill:#eef1eb;stroke:#a8b8ac;stroke-width:1.2}
+svg .sheet{fill:#fffefa;stroke:#b6beb2;stroke-width:1.3}
+svg .dot{fill:#395c50}
+svg .focus{fill:#a3433d}</style><text x="145" y="28" class="label" text-anchor="middle">書き出す</text><text x="455" y="28" class="label" text-anchor="middle">関係を見つける</text><path class="light" d="M300 16V310"/><g text-anchor="middle"><text x="145" y="145">理解</text><text x="67" y="82">記憶</text><text x="220" y="84">説明</text><text x="64" y="215">疑問</text><text x="220" y="219">反論</text><text x="145" y="279">統合</text></g><g class="line"><path d="M438 130L393 93M472 130L513 96M438 151L390 205M472 151L511 205M455 157V263M400 213H500"/></g><g text-anchor="middle"><text x="455" y="145" class="accent">理解</text><text x="377" y="82">記憶</text><text x="530" y="84">説明</text><text x="374" y="215">疑問</text><text x="530" y="219">反論</text><text x="455" y="279">統合</text></g><text x="300" y="341" class="small" text-anchor="middle">最初から構造を決めなくてもよい</text></svg>
