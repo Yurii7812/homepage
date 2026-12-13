@@ -1,5 +1,10 @@
 # Hi I'm Yurii
 
+## 思想・PKM・開発史 Wiki
+
+[総合Wiki — 思想・PKM・実践・ソフトウェアの変遷](wiki/index.md)  
+全82ページと81点の図解。 [総合年表](wiki/timeline.md) · [全ページ](wiki/contents.md) · [現在の方法](wiki/current/index.md)
+
 ## ジャーナリング
 
 [知識管理から、思考の自由へ — ジャーナリングに至るまで](journaling/evolution.md)  
