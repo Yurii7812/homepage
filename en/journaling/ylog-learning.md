@@ -113,25 +113,35 @@ Writing alone is no guarantee of improvement. Repeated practice, checking whethe
 
 ### Materials and writing
 
-Prepare A4 copy paper, blue and red pens, and a clear file for storage. Put the **date in the upper-left corner and the page number in the upper-right corner.** Use blue for the main text and red for numbers and relationship signs. Write from top to bottom as thoughts arise. Leave a blank line when the topic changes. Short notes, long passages and drawings can share one sheet.
+Prepare A4 copy paper, blue and red pens, and a clear file for storage. Put the **date in the upper-left corner and the page number (`1`, `2`, `3` …) in the upper-right corner.** Write only the numeral, without adding the word “Page.” Use blue for the main text and red for numbers and relationship signs. Write from top to bottom as thoughts arise. Leave a blank line when the topic changes. Short notes, long passages and drawings can share one sheet.
 
-You do not need to decide categories, indexes or reference numbers before writing. Assign a location number later, only to passages you want to identify.
+You do not need to decide categories, indexes or reference numbers before writing. Later, assign a red location number only to passages you want to identify. Put it **on the right-hand side of the corresponding passage** and draw two bars below the numeral.
 
-<figure><img src="figures/ylog-learning-paper.svg" alt="One sheet may contain daily life, study, questions and a continuation of an earlier thought."><figcaption>One sheet may contain daily life, study, questions and a continuation of an earlier thought.</figcaption></figure>
+<figure><img src="figures/ylog-learning-paper.svg?v=right2" alt="One sheet may contain daily life, study, questions and a continuation of an earlier thought."><figcaption>One sheet may contain daily life, study, questions and a continuation of an earlier thought.</figcaption></figure>
 
 ### Represent three relationships with bars
 
-Two bars below a number identify the location of that passage. One bar below means **reply** — a continuation of the designated thought. One bar above means **reference** — pointing to related content. Write the number in red where needed.
+Two bars below a number identify the location of that passage. One bar below means **reply** — a continuation of the designated thought. One bar above means **reference** — pointing to related content. Write the numbers in red. A location number always belongs on the right-hand side of the passage it identifies.
 
 <figure><img src="figures/ylog-learning-marks.svg" alt="Even the same number has a different meaning depending on the position and number of bars."><figcaption>Even the same number has a different meaning depending on the position and number of bars.</figcaption></figure>
 
 For example, give the original question about the distributive property the number 1 with two bars below. After writing about something else, write a continuation with a single bar under 1. To point from another passage to the related original question, use 1 with one bar above. On the same page the number identifies the passage. For a different page, include both the page number and passage number (the exact separator notation is not fixed here). The original record can remain where it was written.
 
-### Create indexes later
+### Create three types of indexes later
 
-When records on a theme accumulate, make a topic index on a separate sheet. For example, under “Mathematics,” list “Distributive property” and “Area and expressions” with page and passage numbers. If necessary, create sub-indexes and refer to them from broader indexes. Knowledge, questions and reflections about learning methods can be indexed from several perspectives.
+When records on a theme accumulate, create indexes on separate A4 sheets. Instead of copying the original text, point to the location of the relevant passages or topics. Assign topic IDs such as `a` and `b`.
 
-<figure><img src="figures/ylog-learning-index.svg" alt="Keep the original text chronological while reading it as different collections through indexes."><figcaption>Keep the original text chronological while reading it as different collections through indexes.</figcaption></figure>
+| Index | Example IDs | What it lists |
+| --- | --- | --- |
+| Topic index (references to passages) | `1a`, `2a`, `3a` … | Keywords and page/passage numbers for topic a |
+| Subtopic classification index | `a-1`, `a-2`, `a-3` … | Names and IDs of subtopics belonging to topic a |
+| Top-level index | `all-1`, `all-2`, `all-3` … | Names and IDs of top-level topics only |
+
+For example, assign topic `a` to “Learning” and topic `b` to “Mathematics.” In the top-level index `all-1`, list “Learning a.” In its passage-reference index `1a`, write “Understanding through diagrams 1/3” (passage 3 on page 1). In its subtopic index `a-1`, list “Mathematics b.” In the mathematics passage index `1b`, write “Distributive property 1/1” and “Understanding through area 1/3.”
+
+Write the index ID in the upper-left corner of each sheet, with the topic title next to it. List keywords or topic names together with red reference numbers or IDs. When a sheet fills up, increment its corresponding sequence. Changing the classification does not require changing the original location numbers or topic IDs.
+
+<figure><img src="figures/ylog-learning-index.svg?v=indices2" alt="Find passages without moving the original text, through all-1 (top level), a-1 (subtopics) and 1a or 1b (passage references)."><figcaption>Find passages without moving the original text, through all-1 (top level), a-1 (subtopics) and 1a or 1b (passage references).</figcaption></figure>
 
 There is no obligation to classify everything. Use the index when needed to review passages, summarize your current understanding in your own words or return to a structured curriculum for missing knowledge.
 
