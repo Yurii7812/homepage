@@ -2,6 +2,9 @@
 
 ## Journaling
 
+[Making learning enjoyable — self-regulation, curiosity and ylog](journaling/ylog-learning.md)  
+Systematic study and free exploration, self-regulation, random input, association, expression and practical paper-based ylog, explained with 13 diagrams (2026-12-17).
+
 [Yurii-style Journaling — philosophy and practice](journaling/yurii-journaling.md)  
 The philosophy, practice on paper and digital practice in one page (2026-12-12).
 
