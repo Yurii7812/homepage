@@ -219,6 +219,7 @@ function countryCode(emoji){
 }
 const subdivision={ '1F3F4 E0067 E0062 E0065 E006E E0067 E007F':'GB-ENG','1F3F4 E0067 E0062 E0073 E0063 E0074 E007F':'GB-SCT','1F3F4 E0067 E0062 E0077 E006C E0073 E007F':'GB-WLS'};
 function codeSequence(e){return [...e].map(c=>c.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')).join(' ')}
+const regionNames={"ja":{"142":"アジア","143":"中央アジア","145":"西アジア","150":"ヨーロッパ","151":"東ヨーロッパ","154":"北ヨーロッパ","155":"西ヨーロッパ","001":"世界","002":"アフリカ","005":"南アメリカ","009":"オセアニア","011":"西アフリカ","013":"中央アメリカ","014":"東アフリカ","015":"北アフリカ","017":"中部アフリカ","018":"南部アフリカ","019":"アメリカ大陸","021":"北アメリカ","029":"カリブ","030":"東アジア","034":"南アジア","035":"東南アジア","039":"南ヨーロッパ","053":"オーストララシア","054":"メラネシア","057":"ミクロネシア","061":"ポリネシア","QO":"オセアニア周辺地域"},"en":{"142":"Asia","143":"Central Asia","145":"Western Asia","150":"Europe","151":"Eastern Europe","154":"Northern Europe","155":"Western Europe","001":"world","002":"Africa","005":"South America","009":"Oceania","011":"Western Africa","013":"Central America","014":"Eastern Africa","015":"Northern Africa","017":"Middle Africa","018":"Southern Africa","019":"Americas","021":"Northern America","029":"Caribbean","030":"Eastern Asia","034":"Southern Asia","035":"Southeast Asia","039":"Southern Europe","053":"Australasia","054":"Melanesia","057":"Micronesian Region","061":"Polynesia","QO":"Outlying Oceania"},"ru":{"142":"Азия","143":"Центральная Азия","145":"Западная Азия","150":"Европа","151":"Восточная Европа","154":"Северная Европа","155":"Западная Европа","001":"весь мир","002":"Африка","005":"Южная Америка","009":"Океания","011":"Западная Африка","013":"Центральная Америка","014":"Восточная Африка","015":"Северная Африка","017":"Центральная Африка","018":"Южная Африка","019":"Америка","021":"Североамериканский регион","029":"Карибы","030":"Восточная Азия","034":"Южная Азия","035":"Юго-Восточная Азия","039":"Южная Европа","053":"Австралазия","054":"Меланезия","057":"Микронезия","061":"Полинезия","QO":"Внешняя Океания"}};
 function regionLabel(code){
  const t=translations[lang];
  if(code==='AQ')return t.antarctica;
@@ -227,11 +228,8 @@ function regionLabel(code){
  if(code==='CP')return t.pacific;
  if(code==='EU'||code==='UN')return t.flagOrg;
  const parent=meta.regionParents[code];if(!parent)return t.noRegion;
- try{
-  const dn=new Intl.DisplayNames([lang],{type:'region'});
-  const broad=meta.regionParents[parent];
-  return (broad&&broad!=='001')?[dn.of(broad),dn.of(parent)].join(' · '):dn.of(parent);
- }catch{return t.noRegion}
+ const names=regionNames[lang],broad=meta.regionParents[parent];
+ return (broad&&broad!=='001')?[names[broad]||broad,names[parent]||parent].join(' · '):(names[parent]||t.noRegion);
 }
 function withoutFlag(name){return name.replace(/^[^:：]+[:：]\s*/,'')}
 const aliases={
