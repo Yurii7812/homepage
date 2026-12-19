@@ -25,6 +25,10 @@
 [the-note — CUI版の使い方](the-note/guide.md) · [GitHub](https://github.com/Yurii7812/the-note)  
 Vimでの日付ノート、印、分類、検索、リンクなどの操作をステップごとに図解する。
 
+## 作品集
+
+[海獣の見分け方（パロディー）](works/marine-mammals.md)
+
 ## その他
 
 [絵文字ランダムジェネレーター](../emoji_random_generator.html?lang=ja) — 指定した個数の絵文字を空白なしでランダム生成。
