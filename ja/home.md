@@ -13,4 +13,4 @@
 
 ## 外部リンク
 
-- [note](https://note.com/yurii_buresuto)
+- [note](https://note.com/yurii_share)

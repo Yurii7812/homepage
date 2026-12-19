@@ -13,4 +13,4 @@
 
 ## Внешние ссылки
 
-- [note](https://note.com/yurii_buresuto)
+- [note](https://note.com/yurii_share)
