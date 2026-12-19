@@ -16,4 +16,6 @@ A small Vim-based Markdown notebook centered on daily records, retrospective mar
 
 ## Other
 
+[Random Emoji Generator](../emoji_random_generator.html?lang=en) — Generate any number of emoji without spaces.
+
 [Archive](archive.md) — earlier philosophies, methods, applications and works.
