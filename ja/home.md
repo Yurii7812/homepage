@@ -1,36 +1,16 @@
 # Hi I'm Yurii
 
-## 思想・PKM・開発史 Wiki
+- [思想・PKM・開発史 Wiki](wiki/index.md)
+- [記事](articles.md)
+- [作品](works.md)
+- [アプリ・ツール](tools.md)
 
-[総合Wiki — 思想・PKM・実践・ソフトウェアの変遷](wiki/index.md)  
-全82ページと81点の図解。 [総合年表](wiki/timeline.md) · [全ページ](wiki/contents.md) · [現在の方法](wiki/current/index.md)
+## 連絡先
 
-## ジャーナリング
+- Gmail: [yurii.buresuto@gmail.com](mailto:yurii.buresuto@gmail.com)
+- [SimpleX](https://smp17.simplex.im/a#C30c20jrDmDbd7Zts0H-_sir3R-6RC1aLk9TjqAw2GU)
+- [X](https://x.com/yurii_buresuto)
 
-[学ぶことを楽しくするには — 自己統制、知的好奇心、ylog](journaling/ylog-learning.md)  
-体系的な学習と自由な探索、自己統制、ランダムインプット法、連想・言語化、紙でのylogの実践を13点の図解で説明する（2026-12-17）。
+## 外部リンク
 
-[Ylog — 好きに書くことから、知識へ](journaling/ylog.md)  
-好きに、思いつきで、自分で書く。理解した知識を日常とつなぎ、分からないことを明確にし、学び方を改善する方法と紙・デジタルでの実践を8点のSVG図解で紹介する（2026-12-17）。
-
-[知識管理から、思考の自由へ — ジャーナリングに至るまで](journaling/evolution.md)  
-ツェッテルカステン、ブレスト、ウェビング、そして現在の思想までの変遷を12点の図解でたどる（2026-12-13）。
-
-[複雑さの魅力から目覚めて — ブレスト、ウェビング、そしてジャーナリング](journaling/philosophy.md)  
-知識管理の複雑さに惹かれていた理由と、思考の流れを重視する思想に至った経緯。
-
-[自由に考え、あとからつなぐ — 紙のジャーナリング式PKM](journaling/paper-2026-12-13.md)  
-2026年12月13日版。文章とウェビング、赤い参照番号、最上位・下位トピックの索引、ファイル分割、写真・音声・AIによるデジタル化を14点の図解で説明する。
-
-[the-note — CUI版の使い方](the-note/guide.md) · [GitHub](https://github.com/Yurii7812/the-note)  
-Vimでの日付ノート、印、分類、検索、リンクなどの操作をステップごとに図解する。
-
-## 作品集
-
-[海獣の見分け方（パロディー）](works/marine-mammals.md)
-
-## その他
-
-[絵文字ランダムジェネレーター](../emoji_random_generator.html?lang=ja) — 指定した個数の絵文字を空白なしでランダム生成。
-
-[アーカイブ](archive.md) — 過去の思想、方法、アプリ、作品。
+- [note](https://note.com/yurii_buresuto)

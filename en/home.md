@@ -1,25 +1,16 @@
 # Hi I'm Yurii
 
-## Journaling
+- [Wiki — philosophy, PKM and development history (Japanese)](../ja/wiki/index.md)
+- [Articles](articles.md)
+- [Works](works.md)
+- [Apps & Tools](tools.md)
 
-[Making learning enjoyable — self-regulation, curiosity and ylog](journaling/ylog-learning.md)  
-Systematic study and free exploration, self-regulation, random input, association, expression and practical paper-based ylog, explained with 13 diagrams (2026-12-17).
+## Contact
 
-[Yurii-style Journaling — philosophy and practice](journaling/yurii-journaling.md)  
-The philosophy, practice on paper and digital practice in one page (2026-12-12).
+- Gmail: [yurii.buresuto@gmail.com](mailto:yurii.buresuto@gmail.com)
+- [SimpleX](https://smp17.simplex.im/a#C30c20jrDmDbd7Zts0H-_sir3R-6RC1aLk9TjqAw2GU)
+- [X](https://x.com/yurii_buresuto)
 
-[A philosophy of journaling](journaling/guide.md)  
-Write without interrupting the flow of thought. Knowledge management emerges from that process.
+## External links
 
-[the-note — a journaling app](the-note/guide.md) · [GitHub](https://github.com/Yurii7812/the-note)  
-A small Vim-based Markdown notebook centered on daily records, retrospective marks and indexes.
-
-## Works
-
-[How to tell marine mammals apart (parody)](works/marine-mammals.md)
-
-## Other
-
-[Random Emoji Generator](../emoji_random_generator.html?lang=en) — Generate any number of emoji without spaces.
-
-[Archive](archive.md) — earlier philosophies, methods, applications and works.
+- [note](https://note.com/yurii_buresuto)
