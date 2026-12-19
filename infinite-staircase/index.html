@@ -12,7 +12,7 @@
 </head>
 <body>
 <main>
-<nav><a id="home" href="../#/ja/home.md">← ホーム</a><span><a href="?lang=ja" data-lang="ja">日本語</a><a href="?lang=en" data-lang="en">English</a><a href="?lang=ru" data-lang="ru">Русский</a></span></nav>
+<nav><a id="home" href="../#/ja/works.md">← 戻る</a><span><a href="?lang=ja" data-lang="ja">日本語</a><a href="?lang=en" data-lang="en">English</a><a href="?lang=ru" data-lang="ru">Русский</a></span></nav>
 <header><h1 id="title">無限階段</h1><p id="subtitle">ペンローズの階段 × シェパードトーン</p></header>
 <section class="stage" aria-label="Penrose stairs">
 <svg id="scene" viewBox="0 0 680 470" role="img" aria-labelledby="scene-title">
@@ -33,15 +33,15 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const strings={
-ja:{title:'無限階段',subtitle:'ペンローズの階段 × シェパードトーン',home:'← ホーム',scene:'ペンローズの階段を歩く人',step:'段',note:'音',lap:'周回',play:'▶ 再生',pause:'Ⅱ 停止',up:'↑ 登る',down:'↓ 降りる',speed:'速度',volume:'音量',hint:'再生を押すと音が鳴ります。音量は小さめからお試しください。',how:'仕組み',explain:'8つのオクターブ成分を重ね、低音と高音を弱く、中央の音を強くします。ドレミファソラシと上がるにつれて各成分が移動し、最も高い成分は消え、低い成分が現れます。1オクターブごとに同じ周波数と音量の組み合わせに戻ります。28段を1周すると4オクターブ分の循環が完了します。',error:'音声を開始できませんでした。ブラウザの音声設定を確認してください。'},
-en:{title:'Infinite Staircase',subtitle:'Penrose stairs × Shepard tone',home:'← Home',scene:'A person walking on the Penrose stairs',step:'Step',note:'Note',lap:'Laps',play:'▶ Play',pause:'Ⅱ Pause',up:'↑ Ascend',down:'↓ Descend',speed:'Speed',volume:'Volume',hint:'Press Play to enable sound. Start with the volume low.',how:'How it works',explain:'Eight octave-spaced components are combined, with the middle frequencies louder than the low and high extremes. As the notes ascend through C, D, E, F, G, A and B, the highest component fades out and a low component appears. After one octave the same frequencies and amplitudes recur. One lap of 28 steps completes four octave cycles.',error:'Audio could not start. Check your browser audio settings.'},
-ru:{title:'Бесконечная лестница',subtitle:'Лестница Пенроуза × тон Шепарда',home:'← Главная',scene:'Человек идёт по лестнице Пенроуза',step:'Ступень',note:'Нота',lap:'Круги',play:'▶ Пуск',pause:'Ⅱ Пауза',up:'↑ Вверх',down:'↓ Вниз',speed:'Скорость',volume:'Громкость',hint:'Нажмите «Пуск», чтобы включить звук. Начните с малой громкости.',how:'Как это работает',explain:'Восемь звуковых компонентов с интервалом в октаву звучат одновременно. Средние частоты громче крайних. При переходе от до к си верхний компонент постепенно исчезает, а нижний появляется. Через октаву частоты и амплитуды повторяются. Один круг из 28 ступеней соответствует четырём октавным циклам.',error:'Не удалось включить звук. Проверьте настройки браузера.'}
+ja:{title:'無限階段',subtitle:'ペンローズの階段 × シェパードトーン',home:'← 戻る',scene:'ペンローズの階段を歩く人',step:'段',note:'音',lap:'周回',play:'▶ 再生',pause:'Ⅱ 停止',up:'↑ 登る',down:'↓ 降りる',speed:'速度',volume:'音量',hint:'再生を押すと音が鳴ります。音量は小さめからお試しください。',how:'仕組み',explain:'8つのオクターブ成分を重ね、低音と高音を弱く、中央の音を強くします。ドレミファソラシと上がるにつれて各成分が移動し、最も高い成分は消え、低い成分が現れます。1オクターブごとに同じ周波数と音量の組み合わせに戻ります。28段を1周すると4オクターブ分の循環が完了します。',error:'音声を開始できませんでした。ブラウザの音声設定を確認してください。'},
+en:{title:'Infinite Staircase',subtitle:'Penrose stairs × Shepard tone',home:'← Back',scene:'A person walking on the Penrose stairs',step:'Step',note:'Note',lap:'Laps',play:'▶ Play',pause:'Ⅱ Pause',up:'↑ Ascend',down:'↓ Descend',speed:'Speed',volume:'Volume',hint:'Press Play to enable sound. Start with the volume low.',how:'How it works',explain:'Eight octave-spaced components are combined, with the middle frequencies louder than the low and high extremes. As the notes ascend through C, D, E, F, G, A and B, the highest component fades out and a low component appears. After one octave the same frequencies and amplitudes recur. One lap of 28 steps completes four octave cycles.',error:'Audio could not start. Check your browser audio settings.'},
+ru:{title:'Бесконечная лестница',subtitle:'Лестница Пенроуза × тон Шепарда',home:'← Назад',scene:'Человек идёт по лестнице Пенроуза',step:'Ступень',note:'Нота',lap:'Круги',play:'▶ Пуск',pause:'Ⅱ Пауза',up:'↑ Вверх',down:'↓ Вниз',speed:'Скорость',volume:'Громкость',hint:'Нажмите «Пуск», чтобы включить звук. Начните с малой громкости.',how:'Как это работает',explain:'Восемь звуковых компонентов с интервалом в октаву звучат одновременно. Средние частоты громче крайних. При переходе от до к си верхний компонент постепенно исчезает, а нижний появляется. Через октаву частоты и амплитуды повторяются. Один круг из 28 ступеней соответствует четырём октавным циклам.',error:'Не удалось включить звук. Проверьте настройки браузера.'}
 };
 const lang=new URLSearchParams(location.search).get('lang');
 const l=Object.hasOwn(strings,lang)?lang:'ja', t=strings[l];
 document.documentElement.lang=l;document.title=t.title+' | Yurii';
 for(const id of ['title','subtitle','home','play','speed-label','volume-label','step-label','note-label','lap-label','hint','how','explain','scene-title']) $(id).textContent=t[id.replace('-label','').replace('scene-title','scene')];
-$('home').href='../#/'+l+'/home.md';
+$('home').href='../#/'+l+'/works.md';
 document.querySelector('[data-lang="'+l+'"]').setAttribute('aria-current','page');
 $('direction').textContent=t.up;
 const NS='http://www.w3.org/2000/svg';

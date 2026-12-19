@@ -13,3 +13,6 @@
 .cui-arrow{display:flex;flex-direction:column;align-items:center;min-width:34px;color:#245944;gap:3px;font-size:.75rem}.cui-arrow b{font-size:1.5rem;line-height:1}.cui-arrow kbd{background:white;border:1px solid #a5b6a6;padding:2px 4px;border-radius:3px}
 .cui-explain{flex:1 1 155px;color:#245944}.cui-explain p{margin:0 0 10px}.cui-tree{background:#fffef9;color:#173e7b;border:1px solid #9eac9f;padding:12px}.cui-tree ul{list-style:none;margin:0;padding-left:1.2em}.cui-tree li{border-left:1px solid #91a697;padding-left:.8em}
 @media(max-width:520px){.cui-flow{flex-direction:column;align-items:stretch}.cui-window{flex:auto;font-size:13px}.cui-arrow b{transform:rotate(90deg)}.cui-arrow{min-height:45px}}
+
+#site-nav .language-status{flex:0 0 100%;color:#666;font-size:.85rem}
+#site-nav .language-status[hidden]{display:none}

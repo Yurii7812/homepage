@@ -19,27 +19,75 @@
     if (!valid(file)) return { file: savedLanguage() + "/home.md", section: "" };
     return { file, section: new URLSearchParams(query).get("section") || "" };
   }
+  // Use the information hierarchy, not the browser history, for the back link.
+  function parentFile(file) {
+    const lang = file.split("/")[0], rest = file.slice(3), parts = rest.split("/");
+    if (rest === "home.md") return "";
+    if (parts[0] === "wiki") {
+      if (rest === "wiki/index.md") return lang + "/home.md";
+      if (parts.length === 2 || parts.at(-1) === "index.md") return lang + "/wiki/index.md";
+      return lang + "/wiki/" + parts[1] + "/index.md";
+    }
+    if (parts[0] === "works") return lang + "/works.md";
+    if (["the-note", "yuriinote"].includes(parts[0])) return lang + "/tools.md";
+    if (parts.length > 1) {
+      if (rest.includes("/versions/") || rest.includes("/archive/") || /(?:history|details|guide-\d[^/]*)\.md$/.test(rest)) {
+        return lang + "/" + parts[0] + "/guide.md";
+      }
+      return lang + "/articles.md";
+    }
+    return lang + "/home.md";
+  }
+  let navGeneration = 0;
   function setNav(file) {
-    const lang = file.split("/")[0], rest = file.slice(3);
-    const paired = /^(home\.md|articles\.md|works\.md|tools\.md|archive\.md|works\/marine-mammals\.md|(?:paper-pkm|yuriinote|brainstorm-philosophy|brainstorm-language-learning|journaling|the-note)\/guide\.md|journaling\/(?:yurii-journaling|ylog-learning)\.md)$/.test(rest);
+    const lang = file.split("/")[0], rest = file.slice(3), parent = parentFile(file);
+    ++navGeneration;
     document.documentElement.lang = lang;
     try { localStorage.setItem("lang", lang); } catch {}
     nav.replaceChildren();
-    const home = document.createElement("a");
-    home.href = hashFor(lang + "/home.md");
-    home.textContent = {ja:"ホーム", en:"Home", ru:"Главная"}[lang];
-    nav.append(home);
+    nav.setAttribute("aria-label", {ja:"ナビゲーション",en:"Navigation",ru:"Навигация"}[lang]);
+    const back = document.createElement(parent ? "a" : "span");
+    if (parent) {
+      back.href = hashFor(parent);
+      back.textContent = {ja:"← 戻る", en:"← Back", ru:"← Назад"}[lang];
+    }
+    nav.append(back);
     const langs = document.createElement("span");
     langs.className = "languages";
+    const status = document.createElement("span");
+    status.className = "language-status";
+    status.setAttribute("role", "status");
+    status.hidden = true;
     for (const l of ["ja", "en", "ru"]) {
       const a = document.createElement("a");
-      a.href = hashFor(l + "/" + (paired ? rest : "home.md"));
+      const target = l + "/" + rest;
+      a.href = hashFor(target);
       a.textContent = {ja:"日本語", en:"English", ru:"Русский"}[l];
       a.lang = l;
       if (l === lang) a.setAttribute("aria-current", "page");
+      a.addEventListener("click", async event => {
+        event.preventDefault();
+        const serial = ++navGeneration;
+        status.hidden = true;
+        if (l === lang) return;
+        try {
+          const response = await fetch(new URL(target, root), {method:"HEAD", cache:"no-cache"});
+          if (serial !== navGeneration || route().file !== file) return;
+          if (response.ok) {
+            location.hash = hashFor(target);
+          } else {
+            status.textContent = {ja:"このページはまだ翻訳されていません。",en:"This page has not been translated into that language yet.",ru:"Перевод этой страницы на выбранный язык пока отсутствует."}[lang];
+            status.hidden = false;
+          }
+        } catch {
+          if (serial !== navGeneration || route().file !== file) return;
+          status.textContent = {ja:"言語を切り替えられませんでした。",en:"Unable to switch language.",ru:"Не удалось сменить язык."}[lang];
+          status.hidden = false;
+        }
+      });
       langs.append(a);
     }
-    nav.append(langs);
+    nav.append(langs, status);
   }
   function rewriteLinks(fragment, file) {
     const base = new URL(file, root);

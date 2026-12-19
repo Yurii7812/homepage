@@ -37,7 +37,7 @@
 </head>
 <body>
 <main>
-<nav aria-label="言語とホーム" id="nav"><a id="home" href="./#/ja/home.md">← ホーム</a><div class="languages" role="group" id="languages" aria-label="言語"><button type="button" lang="ja" data-lang="ja">日本語</button><button type="button" lang="en" data-lang="en">English</button><button type="button" lang="ru" data-lang="ru">Русский</button></div></nav>
+<nav aria-label="言語と戻る" id="nav"><a id="home" href="./#/ja/tools.md">← 戻る</a><div class="languages" role="group" id="languages" aria-label="言語"><button type="button" lang="ja" data-lang="ja">日本語</button><button type="button" lang="en" data-lang="en">English</button><button type="button" lang="ru" data-lang="ru">Русский</button></div></nav>
 <header><h1 id="heading">絵文字ランダムジェネレーター</h1><p id="subtitle">すべての Unicode 17.0 絵文字（3,953種類）からランダム抽選</p></header>
 <section>
 <form id="form">
@@ -58,7 +58,7 @@ const EMOJI=["😀","😃","😄","😁","😆","😅","🤣","😂","🙂","�
 const translations={
  ja:{
   title:'絵文字ランダムジェネレーター',subtitle:'すべての Unicode 17.0 絵文字（3,953種類）からランダム抽選',
-  home:'← ホーム',language:'言語',navigation:'言語とホーム',count:'絵文字の個数',generate:'生成',copy:'コピー',result:'生成された絵文字',
+  home:'← 戻る',language:'言語',navigation:'言語とホーム',count:'絵文字の個数',generate:'生成',copy:'コピー',result:'生成された絵文字',
   copied:'コピーしました',failed:'コピーできませんでした。絵文字を選択してコピーしてください。',
   probability:'各絵文字は同じ確率で抽選されます（重複あり）。',
   coverage:'肌色・国旗・組み合わせ・単独の絵文字部品を含みます。新しい絵文字は端末によって表示されない場合があります。',
@@ -66,7 +66,7 @@ const translations={
  },
  en:{
   title:'Random Emoji Generator',subtitle:'Randomly select from all 3,953 Unicode 17.0 emoji.',
-  home:'← Home',language:'Language',navigation:'Language and home',count:'Number of emoji',generate:'Generate',copy:'Copy',result:'Generated emoji',
+  home:'← Back',language:'Language',navigation:'Language and back',count:'Number of emoji',generate:'Generate',copy:'Copy',result:'Generated emoji',
   copied:'Copied!',failed:'Could not copy. Select the emoji and copy them manually.',
   probability:'Each emoji has an equal chance of being selected. Repeats are possible.',
   coverage:'Includes skin tones, flags, combined emoji and standalone emoji components. New emoji may not display on some devices.',
@@ -74,7 +74,7 @@ const translations={
  },
  ru:{
   title:'Генератор случайных эмодзи',subtitle:'Случайный выбор из всех 3 953 эмодзи Unicode 17.0.',
-  home:'← Главная',language:'Язык',navigation:'Язык и главная страница',count:'Количество эмодзи',generate:'Создать',copy:'Копировать',result:'Сгенерированные эмодзи',
+  home:'← Назад',language:'Язык',navigation:'Язык и возврат',count:'Количество эмодзи',generate:'Создать',copy:'Копировать',result:'Сгенерированные эмодзи',
   copied:'Скопировано!',failed:'Не удалось скопировать. Выделите эмодзи и скопируйте их вручную.',
   probability:'У каждого эмодзи одинаковая вероятность выпадения. Возможны повторы.',
   coverage:'Включены оттенки кожи, флаги, составные эмодзи и отдельные компоненты эмодзи. Новые эмодзи могут не отображаться на некоторых устройствах.',
@@ -100,7 +100,7 @@ function setLanguage(value){
  document.documentElement.lang=lang;
  document.title=t.title;
  for(const [id,key] of Object.entries({heading:'title',subtitle:'subtitle',home:'home','count-label':'count',generate:'generate',copy:'copy',probability:'probability',coverage:'coverage',source:'source'})) $(id).textContent=t[key];
- $('home').href='./#/'+lang+'/home.md';
+ $('home').href='./#/'+lang+'/tools.md';
  $('nav').setAttribute('aria-label',t.navigation);
  $('languages').setAttribute('aria-label',t.language);
  result.setAttribute('aria-label',t.result);

@@ -54,7 +54,7 @@
 </style>
 </head>
 <body>
-<p><a href="../" data-i18n="back">← トップへ</a></p>
+<p><a id="works-back" href="../#/ja/works.md">← 戻る</a></p>
 <h1 data-i18n="c_title">I love U Rubik's Cube</h1>
 
 <p>
@@ -194,12 +194,14 @@ import {
   TWO_POW_64, STICKER_POSITIONS, dragMove, SOLVED, stickerIndex,
 } from './cube-core.js?v=5';
 import { cubeGlb } from './gltf.js?v=5';
-import { t, tErr, applyI18n, mountLangSwitch } from '../i18n.js?v=20261127-ru';
+import { t, tErr, applyI18n, mountLangSwitch, getLang } from '../i18n.js?v=20261127-ru';
 
 const $ = (id) => document.getElementById(id);
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 mountLangSwitch();
 applyI18n();
+$('works-back').href = '../#/' + getLang() + '/works.md';
+$('works-back').textContent = {ja:'← 戻る',en:'← Back',ru:'← Назад'}[getLang()];
 
 // シールの色（白・赤・緑・黄・橙・青）。3D と展開図で同じ色を使う。
 const FACE_HEX = ['#f3f3eb', '#db2830', '#189a5d', '#f6cd21', '#f07819', '#1f5ac9'];
