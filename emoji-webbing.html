@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>絵文字ウェビング</title>
+<style>
+:root{color-scheme:light dark;--paper:#fff;--ink:#202420;--muted:#656b65;--bar:#f8f9f8;--line:#d8dcd8;--accent:#345d50;--select:#e5f0eb;--wire:#737d76;--emoji:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#181b19;--ink:#f2f4f2;--muted:#a6b0a9;--bar:#222723;--line:#414a43;--accent:#a1d4bf;--select:#304b40;--wire:#a9b4ac}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.4 system-ui,sans-serif;overflow:hidden}#app{height:100vh;height:100dvh;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+header,footer{padding:8px 12px;background:var(--bar);flex:none}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line)}nav,.tools,.row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}nav{justify-content:space-between;margin-bottom:7px;font-size:13px}nav a{color:var(--accent)}nav span{display:flex;gap:10px}nav a[aria-current]{font-weight:700;text-decoration:none}h1{font-size:17px;margin:0 0 7px;font-weight:650}
+button,select,input{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:7px 10px;touch-action:manipulation}button{cursor:pointer}button:disabled{opacity:.4;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}#boards{max-width:100%;flex:1;min-width:90px}#canvas{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;user-select:none;cursor:crosshair;background:var(--paper)}#world{position:absolute;inset:0;transform-origin:0 0;pointer-events:none}#wires{position:absolute;inset:0;overflow:visible;width:100%;height:100%;pointer-events:none}.wire{stroke:var(--wire);stroke-width:1.6;fill:none;vector-effect:non-scaling-stroke}.hit{stroke:transparent;stroke-width:20;vector-effect:non-scaling-stroke;pointer-events:stroke;cursor:pointer}.node{position:absolute;transform:translate(-50%,-50%);width:52px;height:52px;border:0;border-radius:12px;padding:0;background:transparent;pointer-events:auto;font:32px/1 var(--emoji);display:grid;place-items:center;cursor:grab;touch-action:none}.node.selected{background:var(--select);outline:1.5px solid var(--accent)}.node:active{cursor:grabbing}
+#hint{position:absolute;inset:0;display:grid;place-content:center;pointer-events:none;text-align:center;padding:32px;color:var(--muted);font-size:14px}#hint b{font-size:32px;font-weight:400;display:block;margin-bottom:10px;color:var(--accent)}#hint[hidden]{display:none}#status{font-size:13px;color:var(--muted);min-height:20px;margin-top:6px;overflow-wrap:anywhere}#selection{font-size:13px;color:var(--accent);min-width:0;flex:1}#selection[hidden]{display:none}.tools button{min-width:44px}.tools button[aria-pressed=true]{background:var(--select);border-color:var(--accent)}#scale{font-size:12px;color:var(--muted);min-width:44px;text-align:center}#storage{font-size:11px;color:var(--muted);margin-top:2px}
+dialog{margin:auto auto 0;width:min(600px,100%);max-width:none;max-height:min(70vh,600px);max-height:min(70dvh,600px);border:1px solid var(--line);border-radius:14px 14px 0 0;background:var(--paper);color:var(--ink);padding:12px 12px max(12px,env(safe-area-inset-bottom));overflow:auto;box-shadow:0 -10px 40px #0002}dialog::backdrop{background:#0004}#pickerHead{position:sticky;top:-12px;background:var(--paper);z-index:1;padding:4px 0 8px}#pickerTitle{font-size:16px;font-weight:650;flex:1;margin:0}#search{width:100%;margin:6px 0;font-size:16px}#variantLabel{font-size:13px;display:flex;align-items:center;gap:6px;color:var(--muted)}#variantLabel input{min-height:0;width:18px;height:18px}#results{display:grid;grid-template-columns:repeat(auto-fill,minmax(49px,1fr));gap:4px}#results button{font:28px/1 var(--emoji);height:52px;padding:4px}#more{width:100%;margin-top:7px}#resultStatus{font-size:12px;color:var(--muted);margin:6px 0}#credit{font-size:11px;color:var(--muted);margin:8px 0}#credit a{color:inherit}
+@media(min-width:750px){header,footer{padding-inline:20px}.tools{flex-wrap:nowrap}#boards{max-width:220px}dialog{margin:auto;border-radius:12px}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+<nav><a id="back" href="./#/ja/tools.md">← 戻る</a><span id="languages"><a href="?lang=ja" lang="ja">日本語</a><a href="?lang=en" lang="en">English</a><a href="?lang=ru" lang="ru">Русский</a></span></nav>
+<h1 id="title">絵文字ウェビング</h1>
+<div class="tools"><select id="boards" aria-label="保存したウェビング"></select><button id="new">＋</button><button id="rename">名前変更</button><button id="removeBoard">削除</button><button id="export">PNG</button></div>
+</header>
+<div id="canvas" tabindex="0" aria-label="ウェビング">
+  <div id="world"><svg id="wires" aria-hidden="true"></svg><div id="nodes"></div></div>
+  <div id="hint"><div><b>＋</b><span id="hintText"></span></div></div>
+</div>
+<footer>
+<div class="tools"><button id="undo">↶</button><button id="redo">↷</button><button id="minus">−</button><output id="scale">100%</output><button id="plus">＋</button><button id="fit">全体</button><span id="selection" hidden></span><button id="deleteNode" hidden>削除</button><button id="cancelSelection" hidden>×</button></div>
+<div id="status" role="status"></div><div id="storage"></div>
+</footer>
+</div>
+<dialog id="picker">
+<div id="pickerHead"><div class="row"><h2 id="pickerTitle"></h2><button id="closePicker" aria-label="閉じる">×</button></div><input type="search" id="search" autocomplete="off" enterkeyhint="search"><label id="variantLabel"><input type="checkbox" id="variants"><span id="variantText"></span></label><div id="resultStatus" role="status"></div></div>
+<div id="results"></div><button id="more" hidden></button><p id="credit">Unicode CLDR 48 · <a href="emoji-data/UNICODE-LICENSE.txt" target="_blank" rel="noopener">Unicode License v3</a></p>
+</dialog>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const t={
+ja:{title:"絵文字ウェビング",back:"← 戻る",new:"新規",rename:"名前変更",removeBoard:"削除",export:"PNG",boards:"保存したウェビング",canvas:"ウェビング",undo:"元に戻す",redo:"やり直す",fit:"全体",deleteNode:"削除",cancelSelection:"選択解除",plus:"拡大",minus:"縮小",hint:"好きな場所をタップして絵文字を置く",idle:"空白をタップ：追加　絵文字をタップ：接続　ドラッグ：移動",connecting:"接続先をタップ（空白または絵文字）。同じ絵文字で解除。",picker:"絵文字を選ぶ",connectPicker:"につなぐ絵文字",search:"検索（悲しみ、冬、歩く…）",variants:"肌色のバリエーションも表示",more:"もっと表示",loading:"絵文字を読み込み中…",dataError:"データを読み込めませんでした。再読み込みしてください。",noResults:"該当する絵文字がありません",storage:"このブラウザ内に自動保存。外部へ送信しません。",saveError:"保存できませんでした。ブラウザの設定・容量を確認してください。",name:"ウェビングの名前",defaultName:"ウェビング",deleteBoard:"このウェビングを削除しますか？",close:"閉じる",edgeRemoved:"接続を解除しました",edgeAdded:"接続しました",emptyExport:"絵文字を追加してください"},
+en:{title:"Emoji Webbing",back:"← Back",new:"New",rename:"Rename",removeBoard:"Delete",export:"PNG",boards:"Saved webbings",canvas:"Webbing canvas",undo:"Undo",redo:"Redo",fit:"Fit",deleteNode:"Delete",cancelSelection:"Deselect",plus:"Zoom in",minus:"Zoom out",hint:"Tap anywhere to place an emoji",idle:"Tap empty space to add · tap an emoji to connect · drag to move",connecting:"Tap empty space or another emoji to connect; tap the same emoji to cancel.",picker:"Choose an emoji",connectPicker:"Connect to",search:"Search (sadness, winter, walk…)",variants:"Show skin tone variants",more:"Show more",loading:"Loading emoji…",dataError:"Could not load emoji data. Please reload.",noResults:"No matching emoji",storage:"Saved in this browser only. Nothing is sent elsewhere.",saveError:"Unable to save. Check browser settings or storage.",name:"Name of webbing",defaultName:"Webbing",deleteBoard:"Delete this webbing?",close:"Close",edgeRemoved:"Connection removed",edgeAdded:"Connected",emptyExport:"Add an emoji first"},
+ru:{title:"Веббинг из эмодзи",back:"← Назад",new:"Новый",rename:"Имя",removeBoard:"Удалить",export:"PNG",boards:"Сохранённые схемы",canvas:"Поле схемы",undo:"Отменить",redo:"Повторить",fit:"Целиком",deleteNode:"Удалить",cancelSelection:"Снять выбор",plus:"Увеличить",minus:"Уменьшить",hint:"Нажмите в любом месте, чтобы добавить эмодзи",idle:" Пустое место — добавить · эмодзи — связать · перетаскивание — переместить",connecting:"Нажмите на свободное место или другой эмодзи; повторное нажатие отменяет выбор.",picker:"Выберите эмодзи",connectPicker:"Связать с",search:"Поиск (грусть, зима, ходьба…)",variants:"Показывать варианты цвета кожи",more:"Показать ещё",loading:"Загрузка эмодзи…",dataError:"Не удалось загрузить эмодзи. Обновите страницу.",noResults:"Ничего не найдено",storage:"Автосохранение только в этом браузере. Данные не передаются.",saveError:"Не удалось сохранить. Проверьте настройки или память браузера.",name:"Название схемы",defaultName:"Схема",deleteBoard:"Удалить эту схему?",close:"Закрыть",edgeRemoved:"Связь удалена",edgeAdded:"Связь добавлена",emptyExport:"Сначала добавьте эмодзи"}
+};
+const lang=['ja','en','ru'].includes(new URLSearchParams(location.search).get('lang'))?new URLSearchParams(location.search).get('lang'):'ja',L=t[lang];
+document.documentElement.lang=lang;document.title=L.title;for(const id of ['title','back','rename','removeBoard','export','fit','deleteNode'])$(id).textContent=L[id];
+$('new').textContent='＋ '+L.new;$('back').href='./#/'+lang+'/tools.md';for(const a of $('languages').children){if(a.lang===lang)a.setAttribute('aria-current','page');a.addEventListener('click',e=>{e.preventDefault();const url=new URL(location.href);url.searchParams.set('lang',a.lang);location.href=url.href})}
+for(const id of ['boards','canvas','undo','redo','plus','minus','cancelSelection','new','removeBoard','export']){$(id).setAttribute('aria-label',L[id]);$(id).title=L[id]}$('hintText').textContent=L.hint;$('search').placeholder=L.search;$('search').setAttribute('aria-label',L.search);$('variantText').textContent=L.variants;$('more').textContent=L.more;$('closePicker').setAttribute('aria-label',L.close);$('storage').textContent=L.storage;
+const key='emoji-webbing-v1', uid=()=>crypto.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
+const copy=x=>JSON.parse(JSON.stringify(x));const dateName=()=>new Date().toLocaleDateString(lang);
+function newBoard(){return {id:uid(),name:dateName(),nodes:[],edges:[],view:{x:0,y:0,z:1}}}
+let state;try{state=JSON.parse(localStorage.getItem(key));if(!state||!Array.isArray(state.boards)||!state.boards.length)throw 0}catch{const b=newBoard();state={active:b.id,boards:[b]}}
+let board=state.boards.find(b=>b.id===state.active)||state.boards[0];state.active=board.id;let selected=null,undo=[],redo=[],pending=null;
+function save(){try{localStorage.setItem(key,JSON.stringify(state));$('storage').textContent=L.storage}catch{$('storage').textContent=L.saveError}}
+function snapshot(){return copy({nodes:board.nodes,edges:board.edges})}
+function checkpoint(before=snapshot()){undo.push(before);if(undo.length>100)undo.shift();redo=[]}
+function history(from,to){if(!from.length)return;to.push(snapshot());Object.assign(board,from.pop());selected=null;save();render()}
+function change(fn){checkpoint();fn();save();render()}
+const C=$('canvas'),N=$('nodes'),W=$('wires'),S='http://www.w3.org/2000/svg';
+function view(){const v=board.view;$('world').style.transform='translate('+v.x+'px,'+v.y+'px) scale('+v.z+')';$('scale').textContent=Math.round(v.z*100)+'%'}
+function worldAt(p){const v=board.view;return{x:(p.x-v.x)/v.z,y:(p.y-v.y)/v.z}}
+function local(e){const r=C.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+function center(){return{x:C.clientWidth/2,y:C.clientHeight/2}}
+function zoom(z,p=center(),anchor=worldAt(p)){const v=board.view;v.z=Math.max(.35,Math.min(3,z));v.x=p.x-anchor.x*v.z;v.y=p.y-anchor.y*v.z;view()}
+function find(id){return board.nodes.find(n=>n.id===id)}
+function drawWires(){W.replaceChildren();for(const e of board.edges){const a=find(e.a),b=find(e.b);if(!a||!b)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);if(d<42)continue;const off=23/d;for(const kind of ['wire','hit']){const line=document.createElementNS(S,'line');line.setAttribute('x1',a.x+dx*off);line.setAttribute('y1',a.y+dy*off);line.setAttribute('x2',b.x-dx*off);line.setAttribute('y2',b.y-dy*off);line.setAttribute('class',kind);if(kind==='hit')line.dataset.edge=e.id;W.append(line)}}}
+function render(){view();drawWires();N.replaceChildren();for(const n of board.nodes){const b=document.createElement('button');b.className='node'+(selected===n.id?' selected':'');b.dataset.node=n.id;b.textContent=n.e;b.style.left=n.x+'px';b.style.top=n.y+'px';b.setAttribute('aria-pressed',String(selected===n.id));b.setAttribute('aria-label',n.e);b.addEventListener('click',e=>{if(e.detail===0)tapNode(n.id)});N.append(b)}$('hint').hidden=board.nodes.length>0;$('undo').disabled=!undo.length;$('redo').disabled=!redo.length;$('deleteNode').hidden=$('cancelSelection').hidden=!selected;$('selection').hidden=!selected;$('selection').textContent=selected?find(selected)?.e||'':'';$('status').textContent=selected?L.connecting:L.idle}
+function refreshBoards(){$('boards').replaceChildren(...state.boards.map(b=>new Option(b.name,b.id,b.id===board.id,b.id===board.id)))}
+function switchTo(b){board=b;state.active=b.id;selected=null;undo=[];redo=[];refreshBoards();save();render()}
+$('boards').onchange=()=>switchTo(state.boards.find(b=>b.id===$('boards').value));$('new').onclick=()=>{const b=newBoard();state.boards.push(b);switchTo(b)};$('rename').onclick=()=>{const name=prompt(L.name,board.name);if(name?.trim()){board.name=name.trim();refreshBoards();save()}};$('removeBoard').onclick=()=>{if(!confirm(L.deleteBoard))return;state.boards=state.boards.filter(b=>b!==board);if(!state.boards.length)state.boards.push(newBoard());switchTo(state.boards.at(-1))};
+$('undo').onclick=()=>history(undo,redo);$('redo').onclick=()=>history(redo,undo);$('cancelSelection').onclick=()=>{selected=null;render()};$('deleteNode').onclick=()=>{const id=selected;if(!id)return;change(()=>{board.nodes=board.nodes.filter(n=>n.id!==id);board.edges=board.edges.filter(e=>e.a!==id&&e.b!==id);selected=null})};
+$('plus').onclick=()=>{zoom(board.view.z*1.2);save()};$('minus').onclick=()=>{zoom(board.view.z/1.2);save()};
+function bounds(){return {x:Math.min(...board.nodes.map(n=>n.x))-36,y:Math.min(...board.nodes.map(n=>n.y))-36,right:Math.max(...board.nodes.map(n=>n.x))+36,bottom:Math.max(...board.nodes.map(n=>n.y))+36}}
+$('fit').onclick=()=>{if(!board.nodes.length)board.view={x:0,y:0,z:1};else{const b=bounds(),z=Math.max(.35,Math.min(1.5,C.clientWidth/(b.right-b.x+24),C.clientHeight/(b.bottom-b.y+24)));board.view={z,x:C.clientWidth/2-(b.x+b.right)/2*z,y:C.clientHeight/2-(b.y+b.bottom)/2*z}}view();save()};
+function tapNode(id){if(!find(id))return;if(!selected){selected=id;render();return}if(selected===id){selected=null;render();return}const a=selected,b=id,old=board.edges.find(e=>e.a===a&&e.b===b||e.a===b&&e.b===a);change(()=>{if(old)board.edges=board.edges.filter(e=>e!==old);else board.edges.push({id:uid(),a,b});selected=null});$('status').textContent=old?L.edgeRemoved:L.edgeAdded}
+function tapEdge(id){if(selected){selected=null;render();return}change(()=>{board.edges=board.edges.filter(e=>e.id!==id)});$('status').textContent=L.edgeRemoved}
+const pointers=new Map();let gesture=null;
+function pinchInfo(){const [a,b]=[...pointers.values()];return{p:{x:(a.x+b.x)/2,y:(a.y+b.y)/2},distance:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))}}
+C.addEventListener('pointerdown',e=>{if(e.button!==0&&e.pointerType==='mouse')return;e.preventDefault();const p=local(e);pointers.set(e.pointerId,p);C.setPointerCapture(e.pointerId);if(pointers.size===2){if(gesture?.type==='node'&&gesture.moved){Object.assign(board,gesture.before);render()}const i=pinchInfo();gesture={type:'pinch',distance:i.distance,z:board.view.z,anchor:worldAt(i.p)};return}if(pointers.size!==1)return;const id=e.target.closest('[data-node]')?.dataset.node,edge=e.target.dataset.edge,n=find(id);gesture={type:n?'node':edge?'edge':'pan',id,edge,start:p,view:{...board.view},origin:n?{x:n.x,y:n.y}:null,before:n?snapshot():null,moved:false}});
+C.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId)||!gesture)return;const p=local(e);pointers.set(e.pointerId,p);const g=gesture;if(g.type==='pinch'){if(pointers.size===2){const i=pinchInfo();zoom(g.z*i.distance/g.distance,i.p,g.anchor)}return}if(g.type==='blocked')return;const dx=p.x-g.start.x,dy=p.y-g.start.y;if(!g.moved&&Math.hypot(dx,dy)<6)return;g.moved=true;if(g.type==='node'){const n=find(g.id);n.x=g.origin.x+dx/board.view.z;n.y=g.origin.y+dy/board.view.z;const el=N.querySelector('[data-node="'+n.id+'"]');el.style.left=n.x+'px';el.style.top=n.y+'px';drawWires()}else {board.view.x=g.view.x+dx;board.view.y=g.view.y+dy;view()}});
+function end(e,cancel=false){if(!pointers.has(e.pointerId))return;pointers.delete(e.pointerId);const g=gesture;if(!g)return;if(g.type==='pinch'||g.type==='blocked'){gesture=pointers.size?{type:'blocked'}:null;save();return}gesture=null;if(g.moved){if(g.type==='node'){if(cancel){Object.assign(board,g.before)}else checkpoint(g.before);render()}save();return}if(cancel)return;if(g.type==='node')tapNode(g.id);else if(g.type==='edge')tapEdge(g.edge);else openPicker(worldAt(local(e)))}
+C.addEventListener('pointerup',e=>end(e));C.addEventListener('pointercancel',e=>end(e,true));C.addEventListener('lostpointercapture',e=>end(e,true));
+C.addEventListener('wheel',e=>{e.preventDefault();zoom(board.view.z*Math.exp(-e.deltaY*.002),local(e));save()},{passive:false});
+C.addEventListener('keydown',e=>{if(e.target===C&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openPicker(worldAt(center()))}if(e.key==='Escape'){selected=null;render()}});
+let glyphs=[],rows=[],english=[],ready=false,failed=false,shown=0,matches=[];
+const aliases={
+"🚶":"歩行 散歩 歩く 歩いて 一人歩き walking walk stroll прогулка ходить",
+"👣":"足跡 歩く 道 足 footsteps walking path следы шаги",
+"🌙":"夜 夜中 暗い 月 night moon dark ночь луна",
+"🌑":"夜 暗闇 新月 night dark darkness ночь темнота",
+"❄️":"冬 寒い 冷たい 12月 雪 winter cold snow зима холод снег",
+"💔":"失恋 悲しみ 片思い heartbreak love sadness разбитое сердце грусть",
+"💭":"思考 考える 物思い 考え thinking thought reflection размышление мысли",
+"😢":"悲しい 悲しみ 泣く sadness sad cry грусть печаль плакать",
+"👤":"孤独 一人 自分 loneliness alone self один одиночество",
+"❤️":"恋 愛 好き 恋愛 興味 love crush affection любовь",
+"👨‍❤️‍👨":"同性 恋愛 彼氏 男性 カップル boyfriend gay couple парень пара",
+"📅":"日付 昨日 今日 日記 カレンダー date yesterday today calendar дата вчера сегодня",
+"🧠":"思考 頭 脳 考える mind brain thinking мозг мысли",
+"🕰️":"時間 過去 昨日 time past yesterday время прошлое вчера"
+};
+const normalize=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/ё/g,'е');
+const popular=['😀','😢','😭','😡','😔','😊','😱','🤔','💭','❤️','💔','🧠','👤','👥','👨','👩','🚶','👣','🌙','❄️','🌧️','☀️','🌱','🌳','🔥','🌊','🏠','📅','🕰️','📚','☕','🚪','🔑','⭐','🎭','🕊️','👀','🛤️','💡','🪨'];
+const getJSON=async url=>{const r=await fetch(url);if(!r.ok)throw Error(r.status);return r.json()};
+Promise.all([getJSON('emoji-data/glyphs.json'),getJSON('emoji-data/'+lang+'.json'),lang==='en'?Promise.resolve(null):getJSON('emoji-data/en.json').catch(()=>null)]).then(([g,r,en])=>{if(g.length!==r.length)throw Error('data mismatch');glyphs=g;rows=r;english=en||r;ready=true;if($('picker').open)search()}).catch(()=>{failed=true;if($('picker').open)search()});
+function openPicker(p){pending={...p,from:selected};$('pickerTitle').textContent=pending.from?find(pending.from).e+' '+L.connectPicker:L.picker;$('search').value='';$('picker').showModal();search()}
+$('closePicker').onclick=()=>$('picker').close();$('picker').addEventListener('close',()=>{pending=null});$('picker').addEventListener('click',e=>{if(e.target===$('picker')){const r=$('picker').getBoundingClientRect();if(e.clientY<r.top||e.clientX<r.left||e.clientX>r.right)$('picker').close()}});
+function search(){shown=0;$('results').replaceChildren();$('more').hidden=true;if(!ready){$('resultStatus').textContent=failed?L.dataError:L.loading;return}const q=normalize($('search').value.trim()),terms=q.split(/\s+/).filter(Boolean),variants=$('variants').checked;const scored=[];for(let i=0;i<glyphs.length;i++){const e=glyphs[i];if(!variants&&/[\u{1f3fb}-\u{1f3ff}]/u.test(e)&&!q.includes(e))continue;const name=normalize(rows[i][0]),en=normalize(english[i]?.[0]),keys=normalize(rows[i].join(' ')+' '+(english[i]||[]).join(' ')+' '+(aliases[e]||'')+' '+e);if(!terms.every(w=>keys.includes(w)))continue;let score=q?(e===q?100:name===q||en===q?60:name.includes(q)||en.includes(q)?35:normalize(aliases[e]).includes(q)?25:10):Math.max(0,50-popular.indexOf(e))*(popular.includes(e)?1:0);scored.push({i,score})}matches=scored.sort((a,b)=>b.score-a.score||a.i-b.i).map(s=>s.i);appendResults()}
+function appendResults(){const frag=document.createDocumentFragment();for(const i of matches.slice(shown,shown+144)){const b=document.createElement('button');b.type='button';b.textContent=glyphs[i];b.title=rows[i][0];b.setAttribute('aria-label',rows[i][0]);b.onclick=()=>choose(glyphs[i]);frag.append(b)}$('results').append(frag);shown=Math.min(shown+144,matches.length);$('more').hidden=shown>=matches.length;$('resultStatus').textContent=matches.length?shown+' / '+matches.length:L.noResults}
+$('search').addEventListener('input',search);$('variants').onchange=search;$('more').onclick=appendResults;
+function choose(e){if(!pending)return;const p=pending;change(()=>{const n={id:uid(),e,x:p.x,y:p.y};board.nodes.push(n);if(p.from&&find(p.from))board.edges.push({id:uid(),a:p.from,b:n.id});selected=null});$('picker').close()}
+$('export').onclick=()=>{if(!board.nodes.length){$('status').textContent=L.emptyExport;return}const b=bounds(),w=b.right-b.x,h=b.bottom-b.y,z=Math.min(2,4096/w,4096/h);const c=document.createElement('canvas');c.width=Math.ceil(w*z);c.height=Math.ceil(h*z);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.scale(z,z);x.translate(-b.x,-b.y);x.lineWidth=1.6;x.strokeStyle='#737d76';for(const e of board.edges){const a=find(e.a),n=find(e.b);if(!a||!n)continue;const dx=n.x-a.x,dy=n.y-a.y,d=Math.hypot(dx,dy);if(d<42)continue;const off=23/d;x.beginPath();x.moveTo(a.x+dx*off,a.y+dy*off);x.lineTo(n.x-dx*off,n.y-dy*off);x.stroke()}x.font='32px '+getComputedStyle(document.body).getPropertyValue('--emoji');x.textAlign='center';x.textBaseline='middle';for(const n of board.nodes)x.fillText(n.e,n.x,n.y);c.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=(board.name.replace(/[\\/:*?"<>|]/g,'-')||L.defaultName)+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),30000)},'image/png')};
+refreshBoards();render();save();
+</script>
+</body>
+</html>
